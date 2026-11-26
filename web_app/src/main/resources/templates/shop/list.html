@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Shop')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<main class="page">
+    <h1 th:if="${category != null and category != ''}" th:text="${category}">Category</h1>
+    <h1 th:if="${(category == null or category == '') and q != null and q != ''}" th:text="|Results for &quot;${q}&quot;|">Results</h1>
+    <h1 th:if="${(category == null or category == '') and (q == null or q == '')}">All products</h1>
+    <p class="muted" th:text="${total} + ' products'">0 products</p>
+
+    <form class="row" th:action="@{/shop}" method="get" style="margin:14px 0 20px">
+        <input type="hidden" name="q" th:value="${q}">
+        <select name="category" onchange="this.form.submit()">
+            <option value="">All categories</option>
+            <option th:each="c : ${menuCategories}" th:value="${c}" th:text="${c}" th:selected="${c == category}">Cat</option>
+        </select>
+        <select name="gender" onchange="this.form.submit()">
+            <option value="">Everyone</option>
+            <option value="Women" th:selected="${gender == 'Women'}">Women</option>
+            <option value="Men" th:selected="${gender == 'Men'}">Men</option>
+        </select>
+        <select name="sort" onchange="this.form.submit()">
+            <option value="popular" th:selected="${sort == 'popular'}">Most popular</option>
+            <option value="rating" th:selected="${sort == 'rating'}">Best rated</option>
+            <option value="new" th:selected="${sort == 'new'}">Newest</option>
+            <option value="price_asc" th:selected="${sort == 'price_asc'}">Price: low to high</option>
+            <option value="price_desc" th:selected="${sort == 'price_desc'}">Price: high to low</option>
+        </select>
+    </form>
+
+    <div class="grid">
+        <th:block th:each="p : ${products}"><a th:replace="~{fragments :: card(${p})}"></a></th:block>
+    </div>
+    <p th:if="${total == 0}">Nothing found. Try another search.</p>
+
+    <div class="pager" th:if="${pages > 1}">
+        <a class="chip" th:each="i : ${#numbers.sequence(1, pages)}" th:classappend="${i == page} ? 'on'"
+           th:href="@{/shop(category=${category}, gender=${gender}, q=${q}, sort=${sort}, page=${i})}" th:text="${i}">1</a>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

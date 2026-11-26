@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head(${p.product_name})}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <p class="muted"><a th:href="@{/manager/products}">Products</a> &rsaquo; <span th:text="${p.category}">Cat</span></p>
+    <div class="section-head">
+        <div>
+            <h1 class="row" style="align-items:center;gap:14px"><img class="thumb thumb-big" th:src="@{/img/product/{id}.jpg(id=${p.product_id})}" alt=""><span th:text="${p.product_name}">Product</span></h1>
+            <p class="muted" th:text="${p.product_id} + ' · ' + ${p.product_type} + ' · ' + ${p.gender} + ' · ' + (${p.fabric} ?: '') + ' · sizes ' + ${#strings.replace(p.sizes, '|', '/')} + ' · launched ' + ${p.launch_month}">info</p>
+        </div>
+        <div class="row">
+            <a class="btn btn-ghost" th:if="${p.active}" th:href="@{/product/{id}(id=${p.product_id})}">View in shop</a>
+            <form th:action="@{/manager/products/{id}/active(id=${p.product_id})}" method="post">
+                <input type="hidden" name="active" th:value="${!p.active}">
+                <button class="btn btn-ghost" type="submit" th:text="${p.active} ? 'Hide from shop' : 'Show in shop'">Hide</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="kpis">
+        <div class="kpi"><div class="label">Price now</div>
+            <div class="value" th:text="'₹' + ${#numbers.formatInteger(p.sale_price, 1, 'COMMA')}">0</div>
+            <div class="sub" th:text="${p.discount_pct > 0} ? 'list ₹' + ${p.base_price} + ', ' + ${#numbers.formatDecimal(p.discount_pct * 100, 1, 0)} + '% off' : 'no discount'">-</div></div>
+        <div class="kpi"><div class="label">Stock now</div>
+            <div class="value" th:text="${p.stock}">0</div><div class="sub">units</div></div>
+        <div class="kpi"><div class="label">Units sold (all time)</div>
+            <div class="value" th:text="${#numbers.formatInteger(totals.units, 1, 'COMMA')}">0</div>
+            <div class="sub" th:text="'₹' + ${#numbers.formatDecimal(totals.revenue / 100000.0, 1, 2)} + ' L revenue'">-</div></div>
+        <div class="kpi"><div class="label">Rating</div>
+            <div class="value" th:text="${p.rating != null} ? '★ ' + ${p.rating} : '-'">-</div>
+            <div class="sub" th:text="${p.rating_count} + ' ratings · ' + (${totals.units > 0} ? ${#numbers.formatDecimal(totals.returned_units * 100.0 / totals.units, 1, 0)} : 0) + '% returned'">-</div></div>
+        <div class="kpi"><div class="label">Engagement</div>
+            <div class="value" th:text="${#numbers.formatInteger(totals.likes, 1, 'COMMA')}">0</div>
+            <div class="sub" th:text="'likes · ' + ${#numbers.formatInteger(totals.cart_adds, 1, 'COMMA')} + ' cart adds'">-</div></div>
+    </div>
+
+    <div class="panels">
+        <div class="panel">
+            <h3 th:text="${forecast != null} ? 'Forecast for ' + ${forecast.forecast_month} : 'Forecast'">Forecast</h3>
+            <div th:if="${forecast == null}">
+                <p><span class="tag new">New product</span></p>
+                <p class="muted">No forecast yet: this product was added after the last monthly retrain. At the next retrain the
+                    models treat it as a new product (cold start) and estimate its sales from similar products.</p>
+            </div>
+            <div th:if="${forecast != null}">
+                <div class="row" style="gap:28px">
+                    <div><div class="muted">Forecast units</div><div style="font-size:30px;font-weight:700" th:text="${#numbers.formatDecimal(forecast.forecast_units, 1, 0)}">0</div></div>
+                    <div><div class="muted">vs this month</div><div style="font-size:20px;font-weight:600"
+                         th:class="${forecast.demand_change >= 0} ? 'up' : 'down'"
+                         th:text="${forecast.demand_change != null} ? ((${forecast.demand_change >= 0} ? '+' : '') + ${#numbers.formatDecimal(forecast.demand_change * 100, 1, 0)} + '%') : '-'">0%</div></div>
+                    <div><div class="muted">Order now</div><div style="font-size:30px;font-weight:700" th:text="${forecast.order_now}">0</div></div>
+                </div>
+                <p>
+                    <span class="tag rising" th:if="${#strings.startsWith(forecast.alert, 'Demand rising')}">Demand rising - order early</span>
+                    <span class="tag normal" th:if="${forecast.alert == 'Normal reorder'}">Normal reorder</span>
+                    <span class="tag enough" th:if="${forecast.alert == 'Enough stock'}">Enough stock</span>
+                </p>
+                <p class="muted" th:text="'Order = forecast ' + ${#numbers.formatDecimal(forecast.forecast_units, 1, 0)} + ' + safety stock ' + ${#numbers.formatDecimal(forecast.safety_stock, 1, 0)} + ' - stock now ' + ${forecast.stock_now}">-</p>
+                <table class="data" th:unless="${#lists.isEmpty(forecastSizes)}">
+                    <tr><th>Size</th><th class="num">Share</th><th class="num">Forecast</th><th class="num">Order</th></tr>
+                    <tr th:each="s : ${forecastSizes}">
+                        <td th:text="${s.size_label}">M</td>
+                        <td class="num" th:text="${#numbers.formatDecimal(s.share * 100, 1, 0)} + '%'">0</td>
+                        <td class="num" th:text="${#numbers.formatDecimal(s.forecast_units, 1, 0)}">0</td>
+                        <td class="num" th:text="${s.units_to_order}">0</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h3>What if?</h3>
+            <p class="muted">See how next month's forecast changes with a different discount or price (live from the ML service).</p>
+            <form th:action="@{/manager/products/{id}(id=${p.product_id})}" method="get" class="row">
+                <div><label for="wiDiscount">Discount %</label>
+                    <input id="wiDiscount" type="number" name="wiDiscount" min="0" max="90" step="5" style="width:110px"
+                           th:value="${wiDiscount != null} ? ${wiDiscount} : 30"></div>
+                <div><label for="wiPrice">Price ₹ (optional)</label>
+                    <input id="wiPrice" type="number" name="wiPrice" min="50" style="width:130px" th:value="${wiPrice}" th:placeholder="${p.base_price}"></div>
+                <button class="btn" type="submit">Forecast</button>
+            </form>
+            <div class="whatif" th:if="${whatIf != null}">
+                <div th:if="${whatIf.containsKey('error')}" style="color:var(--bad)" th:text="${whatIf.error}">error</div>
+                <div th:unless="${whatIf.containsKey('error')}">
+                    With <b th:text="${#numbers.formatDecimal(whatIf.planned_discount * 100, 1, 0)} + '% off'">30%</b>
+                    at <b th:text="'₹' + ${whatIf.planned_price}">price</b>:
+                    <b th:text="${whatIf.forecast_units} + ' units'">0</b>
+                    (<span th:text="(${whatIf.change_vs_baseline_pct >= 0} ? '+' : '') + ${whatIf.change_vs_baseline_pct} + '%'">0</span>
+                    vs the planned forecast of <span th:text="${whatIf.baseline_forecast_units}">0</span>),
+                    expected revenue <b th:text="'₹' + ${#numbers.formatInteger(whatIf.expected_revenue, 1, 'COMMA')}">0</b>,
+                    order <b th:text="${whatIf.units_to_order}">0</b> units.
+                </div>
+            </div>
+            <h3 style="margin-top:20px">Stock and price</h3>
+            <form th:action="@{/manager/products/{id}/restock(id=${p.product_id})}" method="post" class="row">
+                <div><label for="units">Add stock (units)</label>
+                    <input id="units" type="number" name="units" min="1" max="10000" style="width:130px"
+                           th:value="${forecast != null and forecast.order_now > 0} ? ${forecast.order_now} : 20"></div>
+                <button class="btn" type="submit">Restock</button>
+            </form>
+            <form th:action="@{/manager/products/{id}/pricing(id=${p.product_id})}" method="post" class="row">
+                <div><label for="discountPercent">Discount %</label>
+                    <input id="discountPercent" type="number" name="discountPercent" min="0" max="90" step="5" style="width:110px"
+                           th:value="${#numbers.formatDecimal(p.discount_pct * 100, 1, 0)}"></div>
+                <div><label for="price">List price ₹</label>
+                    <input id="price" type="number" name="price" min="50" style="width:130px" th:value="${p.base_price}"></div>
+                <button class="btn btn-ghost" type="submit">Save</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="panels" style="margin-top:16px">
+        <div class="panel">
+            <h3>Units sold per month</h3>
+            <div class="chart-box"><canvas id="monthChart" aria-label="Units sold per month"></canvas></div>
+        </div>
+        <div class="panel">
+            <h3>Units sold per size (all time)</h3>
+            <div class="chart-box"><canvas id="sizeChart" aria-label="Units sold per size"></canvas></div>
+        </div>
+    </div>
+
+    <div class="panels" style="margin-top:16px">
+        <div class="panel">
+            <h3>Latest ratings</h3>
+            <p class="muted" th:if="${#lists.isEmpty(reviews)}">No ratings yet.</p>
+            <div th:each="r : ${reviews}" style="padding:5px 0;border-bottom:1px solid var(--line)">
+                <span class="stars" th:text="${#strings.repeat('★', r.rating.intValue())}">★</span>
+                <span class="muted" th:text="${r.customer_id} + ' · size ' + ${r.size_label} + ' · ' + ${#dates.format(r.order_date, 'dd MMM yyyy')}">-</span>
+            </div>
+        </div>
+        <div class="panel">
+            <h3>Bought together / similar (recommender)</h3>
+            <p class="muted" th:if="${#lists.isEmpty(similar)}">No data yet.</p>
+            <div th:each="s : ${similar}" style="padding:5px 0">
+                <img class="thumb" th:src="@{/img/product/{id}.jpg(id=${s.product_id})}" alt="">
+                <a th:href="@{/manager/products/{id}(id=${s.product_id})}" th:text="${s.product_name}">P</a>
+            </div>
+        </div>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script th:inline="javascript">
+    const labels = /*[[${chartLabels}]]*/ [];
+    const units = /*[[${chartUnits}]]*/ [];
+    const fc = /*[[${forecast != null} ? ${forecast.forecast_units} : null]]*/ null;
+    const fMonth = /*[[${forecast != null} ? ${forecast.forecast_month} : '']]*/ '';
+    const sizeLabels = /*[[${sizeLabels}]]*/ [];
+    const sizeUnits = /*[[${sizeUnits}]]*/ [];
+    if (window.Chart) {
+        const allLabels = fc != null ? labels.concat([fMonth + ' (forecast)']) : labels;
+        const actual = fc != null ? units.concat([null]) : units;
+        const datasets = [{label: 'Units sold', data: actual, borderColor: '#2a5bd7', backgroundColor: '#2a5bd7', borderWidth: 2, pointRadius: 2, tension: 0.2}];
+        if (fc != null && units.length) {
+            const line = units.map(() => null);
+            line[line.length - 1] = units[units.length - 1];
+            line.push(fc);
+            datasets.push({label: 'Forecast', data: line, borderColor: '#eb6834', backgroundColor: '#eb6834', borderWidth: 2, borderDash: [6, 4], pointRadius: 4});
+        }
+        new Chart(document.getElementById('monthChart'), {type: 'line', data: {labels: allLabels, datasets: datasets},
+            options: {maintainAspectRatio: false, interaction: {mode: 'index', intersect: false},
+                plugins: {legend: {position: 'top', align: 'end'}},
+                scales: {y: {beginAtZero: true, grid: {color: '#eeede8'}}, x: {grid: {display: false}}}}});
+        new Chart(document.getElementById('sizeChart'), {type: 'bar',
+            data: {labels: sizeLabels, datasets: [{label: 'Units', data: sizeUnits, backgroundColor: '#2a5bd7', borderRadius: 4}]},
+            options: {maintainAspectRatio: false, plugins: {legend: {display: false}},
+                scales: {y: {beginAtZero: true, grid: {color: '#eeede8'}}, x: {grid: {display: false}}}}});
+    }
+</script>
+</body>
+</html>

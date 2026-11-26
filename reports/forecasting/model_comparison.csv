@@ -1,0 +1,91 @@
+category,model,test_rows,MAE,RMSE,WAPE,bias,R2
+Dresses,linear,285,9.6596,12.9389,0.2091,0.0707,0.7844
+Dresses,random_forest,285,9.5507,13.1016,0.2068,-0.0258,0.7789
+Dresses,xgboost,285,9.8266,13.2004,0.2128,0.0255,0.7755
+Dresses,shared_linear,285,8.4275,11.1779,0.1825,-0.0011,0.8391
+Dresses,shared_random_forest,285,8.8599,12.0104,0.1918,-0.0254,0.8142
+Dresses,shared_xgboost,285,8.5325,11.5838,0.1847,-0.0021,0.8272
+Dresses,blend,285,8.4992,11.3352,0.1840,0.0064,0.8345
+Dresses,baseline_seasonal,285,14.7811,20.3321,0.3200,0.0171,0.4675
+Dresses,baseline_last_month,285,19.0456,26.3720,0.4124,-0.0207,0.1041
+Summer Accessories,linear,296,9.1430,11.8612,0.1632,0.0075,0.8655
+Summer Accessories,random_forest,296,10.4896,14.4021,0.1872,-0.0452,0.8016
+Summer Accessories,xgboost,296,10.6292,14.5443,0.1897,-0.0265,0.7977
+Summer Accessories,shared_linear,296,9.4461,12.1978,0.1686,0.0058,0.8577
+Summer Accessories,shared_random_forest,296,9.8389,12.6894,0.1756,-0.0231,0.8460
+Summer Accessories,shared_xgboost,296,9.5961,12.4691,0.1713,-0.0045,0.8513
+Summer Accessories,blend,296,9.3126,12.2006,0.1662,-0.0142,0.8576
+Summer Accessories,baseline_seasonal,296,16.7692,22.7730,0.2993,0.0339,0.5040
+Summer Accessories,baseline_last_month,296,23.9831,33.8245,0.4281,-0.0160,-0.0942
+Summer Bottoms,linear,338,7.7713,10.1596,0.1873,0.0433,0.7979
+Summer Bottoms,random_forest,338,8.3256,10.9518,0.2006,-0.0213,0.7651
+Summer Bottoms,xgboost,338,8.5980,11.3103,0.2072,0.0120,0.7495
+Summer Bottoms,shared_linear,338,7.7714,10.1628,0.1873,0.0389,0.7977
+Summer Bottoms,shared_random_forest,338,7.9783,10.4238,0.1923,0.0151,0.7872
+Summer Bottoms,shared_xgboost,338,7.8119,10.2293,0.1883,0.0391,0.7951
+Summer Bottoms,blend,338,7.6414,9.9107,0.1842,0.0217,0.8077
+Summer Bottoms,baseline_seasonal,338,12.3837,16.3380,0.2984,0.0084,0.4773
+Summer Bottoms,baseline_last_month,338,17.2130,24.0630,0.4148,-0.0304,-0.1339
+Summer Tops,linear,514,10.5139,14.7239,0.1908,-0.0231,0.8321
+Summer Tops,random_forest,514,10.9435,16.0819,0.1986,-0.0482,0.7997
+Summer Tops,xgboost,514,10.8703,15.6892,0.1972,-0.0283,0.8094
+Summer Tops,shared_linear,514,10.0316,14.1669,0.1820,0.0003,0.8446
+Summer Tops,shared_random_forest,514,10.5714,15.4352,0.1918,-0.0301,0.8155
+Summer Tops,shared_xgboost,514,10.3679,14.9453,0.1881,-0.0162,0.8270
+Summer Tops,blend,514,9.9976,14.4593,0.1814,-0.0244,0.8381
+Summer Tops,baseline_seasonal,514,16.8855,24.1929,0.3064,0.0014,0.5468
+Summer Tops,baseline_last_month,514,24.2237,35.0992,0.4395,-0.0257,0.0460
+Swimwear,linear,222,4.5433,5.9953,0.2419,-0.0180,0.8045
+Swimwear,random_forest,222,4.4383,5.9767,0.2363,-0.0192,0.8057
+Swimwear,xgboost,222,4.6304,6.2456,0.2465,-0.0148,0.7878
+Swimwear,shared_linear,222,4.9041,6.5284,0.2611,-0.0043,0.7682
+Swimwear,shared_random_forest,222,4.4552,5.9832,0.2372,0.0442,0.8053
+Swimwear,shared_xgboost,222,4.4099,6.0085,0.2348,0.0273,0.8036
+Swimwear,blend,222,4.2087,5.6542,0.2241,0.0026,0.8261
+Swimwear,baseline_seasonal,222,7.3450,9.6705,0.3910,0.0260,0.4913
+Swimwear,baseline_last_month,222,10.0360,14.1482,0.5343,-0.0235,-0.0888
+Winter Bottoms,linear,408,10.9038,15.9667,0.1869,0.0205,0.8293
+Winter Bottoms,random_forest,408,11.9254,19.2607,0.2044,-0.0764,0.7515
+Winter Bottoms,xgboost,408,11.9378,19.0237,0.2046,-0.0715,0.7576
+Winter Bottoms,shared_linear,408,10.4943,15.5884,0.1799,-0.0013,0.8372
+Winter Bottoms,shared_random_forest,408,10.8395,16.2374,0.1858,-0.0283,0.8234
+Winter Bottoms,shared_xgboost,408,10.5289,15.8887,0.1805,-0.0160,0.8309
+Winter Bottoms,blend,408,10.4879,15.9256,0.1798,-0.0283,0.8301
+Winter Bottoms,baseline_seasonal,408,17.5085,25.0715,0.3001,0.0044,0.5790
+Winter Bottoms,baseline_last_month,408,22.5221,31.3485,0.3861,-0.0148,0.3418
+Winter Innerwear & Hosiery,linear,229,15.3124,23.6288,0.2419,-0.1225,0.9288
+Winter Innerwear & Hosiery,random_forest,229,13.8241,26.0867,0.2184,-0.0314,0.9132
+Winter Innerwear & Hosiery,xgboost,229,12.6411,23.0973,0.1997,-0.0421,0.9320
+Winter Innerwear & Hosiery,shared_linear,229,14.1402,22.5685,0.2234,0.0055,0.9350
+Winter Innerwear & Hosiery,shared_random_forest,229,13.5524,26.0821,0.2141,-0.0927,0.9132
+Winter Innerwear & Hosiery,shared_xgboost,229,11.8056,22.5509,0.1865,-0.0484,0.9351
+Winter Innerwear & Hosiery,blend,229,12.1162,22.7413,0.1914,-0.0577,0.9340
+Winter Innerwear & Hosiery,baseline_seasonal,229,31.4312,50.6704,0.4965,-0.2486,0.6726
+Winter Innerwear & Hosiery,baseline_last_month,229,41.8297,72.4986,0.6608,-0.0187,0.3297
+Winter Knitwear & Tops,linear,533,8.5995,12.4054,0.1889,0.0310,0.8800
+Winter Knitwear & Tops,random_forest,533,9.4136,14.6646,0.2068,-0.0124,0.8323
+Winter Knitwear & Tops,xgboost,533,9.4975,14.5788,0.2086,0.0199,0.8342
+Winter Knitwear & Tops,shared_linear,533,8.3806,12.4552,0.1841,0.0247,0.8790
+Winter Knitwear & Tops,shared_random_forest,533,9.1581,13.5593,0.2012,-0.0177,0.8566
+Winter Knitwear & Tops,shared_xgboost,533,8.6256,12.5865,0.1895,0.0180,0.8764
+Winter Knitwear & Tops,blend,533,8.4491,12.6956,0.1856,0.0095,0.8743
+Winter Knitwear & Tops,baseline_seasonal,533,15.4633,22.0104,0.3397,-0.0398,0.6221
+Winter Knitwear & Tops,baseline_last_month,533,22.1445,32.7522,0.4864,-0.0164,0.1633
+Winter Outerwear,linear,411,7.8161,12.6228,0.2273,0.0556,0.9181
+Winter Outerwear,random_forest,411,7.7092,15.3570,0.2242,-0.0374,0.8788
+Winter Outerwear,xgboost,411,7.8110,14.0722,0.2272,-0.0061,0.8982
+Winter Outerwear,shared_linear,411,7.0822,12.1747,0.2060,0.0212,0.9238
+Winter Outerwear,shared_random_forest,411,6.8877,12.5961,0.2003,-0.0181,0.9184
+Winter Outerwear,shared_xgboost,411,6.8511,11.9280,0.1993,-0.0125,0.9269
+Winter Outerwear,blend,411,6.6298,11.8772,0.1928,-0.0053,0.9275
+Winter Outerwear,baseline_seasonal,411,14.8674,24.0072,0.4324,-0.1442,0.7037
+Winter Outerwear,baseline_last_month,411,21.0560,35.4049,0.6124,-0.0122,0.3555
+ALL,linear,3236,9.3480,13.8756,0.1978,0.0077,0.8911
+ALL,random_forest,3236,9.7245,15.8257,0.2057,-0.0388,0.8583
+ALL,xgboost,3236,9.7361,15.2765,0.2060,-0.0178,0.8680
+ALL,shared_linear,3236,8.9515,13.4634,0.1894,0.0102,0.8975
+ALL,shared_random_forest,3236,9.2073,14.5223,0.1948,-0.0253,0.8807
+ALL,shared_xgboost,3236,8.8483,13.6713,0.1872,-0.0047,0.8943
+ALL,blend,3236,8.6887,13.5511,0.1838,-0.0123,0.8961
+ALL,baseline_seasonal,3236,16.1821,25.0010,0.3423,-0.0356,0.6464
+ALL,baseline_last_month,3236,22.3266,35.6026,0.4723,-0.0195,0.2829

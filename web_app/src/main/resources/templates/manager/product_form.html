@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Add product')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <form class="formbox" style="max-width:560px" th:action="@{/manager/products}" method="post">
+        <h1>Add a product</h1>
+        <p class="muted">Each colour / print is its own product. A new colour gets its colour family automatically when the
+            ML models retrain (config/colour_families.py).</p>
+        <label for="category">Category</label>
+        <select id="category" name="category" required>
+            <option th:each="c : ${menuCategories}" th:value="${c}" th:text="${c}">Cat</option>
+        </select>
+        <label for="productType">Type</label>
+        <input id="productType" name="productType" list="types" placeholder="e.g. Graphic Tee" required>
+        <datalist id="types"><option th:each="t : ${types}" th:value="${t}"></option></datalist>
+        <label for="gender">For</label>
+        <select id="gender" name="gender"><option>Unisex</option><option>Men</option><option>Women</option></select>
+        <div class="row">
+            <div style="flex:1"><label for="colour">Colour</label>
+                <input id="colour" name="colour" list="colours" placeholder="e.g. Lavender" required>
+                <datalist id="colours"><option th:each="c : ${colours}" th:value="${c}"></option></datalist></div>
+            <div style="flex:1"><label for="pattern">Print / pattern</label>
+                <input id="pattern" name="pattern" placeholder="e.g. Solid, Floral"></div>
+        </div>
+        <div class="row">
+            <div style="flex:1"><label for="fit">Fit (optional)</label>
+                <input id="fit" name="fit" placeholder="e.g. Slim"></div>
+            <div style="flex:1"><label for="fabric">Fabric</label>
+                <input id="fabric" name="fabric" list="fabrics" placeholder="e.g. Cotton">
+                <datalist id="fabrics"><option th:each="f : ${fabrics}" th:value="${f}"></option></datalist></div>
+        </div>
+        <label for="sizes">Sizes</label>
+        <select id="sizes" name="sizes" required>
+            <option th:each="s : ${sizeSets}" th:value="${s}" th:text="${#strings.replace(s, '|', ' / ')}">S/M/L</option>
+        </select>
+        <div class="row">
+            <div style="flex:1"><label for="price">Price (₹)</label>
+                <input id="price" type="number" name="price" min="50" required></div>
+            <div style="flex:1"><label for="stock">Opening stock (units)</label>
+                <input id="stock" type="number" name="stock" min="0" value="50" required></div>
+        </div>
+        <button class="btn" type="submit">Add product</button>
+    </form>
+</main>
+</body>
+</html>

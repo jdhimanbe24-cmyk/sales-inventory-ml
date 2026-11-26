@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Liked products')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<main class="page">
+    <h1>Liked products</h1>
+    <p class="muted" th:text="${#lists.size(products)} + ' products'">0</p>
+    <div class="grid">
+        <th:block th:each="p : ${products}"><a th:replace="~{fragments :: card(${p})}"></a></th:block>
+    </div>
+    <p th:if="${#lists.isEmpty(products)}">You haven't liked anything yet. Tap &#9825; Like on a product page.</p>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

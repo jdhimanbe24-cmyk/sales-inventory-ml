@@ -1,0 +1,30 @@
+PREPROCESSING SUMMARY
+
+Rows: train 4,961 | test 3,236 | predict 280
+Train target months: 2024-01 .. 2025-09
+Test target months:  2025-10 .. 2026-09
+Predict target month: 2026-10
+Model features: 198 (40 numeric + 158 one-hot)
+
+Rows per category (train / test / predict):
+  Summer Tops                    771 /  514 /  45
+  Summer Bottoms                 525 /  338 /  30
+  Dresses                        444 /  285 /  25
+  Swimwear                       326 /  222 /  20
+  Summer Accessories             452 /  296 /  25
+  Winter Knitwear & Tops         814 /  533 /  45
+  Winter Bottoms                 630 /  408 /  35
+  Winter Innerwear & Hosiery     368 /  229 /  20
+  Winter Outerwear               631 /  411 /  35
+
+Checks:
+  missing values in train/test features: 0
+  new-product rows (cold start, months_since_launch < 2): 116
+  rows using estimated last-year sales: 2558
+  size_share rows: 1,633 (each product's shares sum to 1)
+
+Baselines on the TEST set (the ML models must beat these):
+  next month = this month       MAE  22.33 | RMSE  35.60 | WAPE  47.2%
+  next month = 3-month average  MAE  23.19 | RMSE  37.37 | WAPE  49.1%
+  3-month avg x season change   MAE  16.18 | RMSE  25.00 | WAPE  34.2%
+  (MAE = average units off per product; WAPE = total error as % of total units)

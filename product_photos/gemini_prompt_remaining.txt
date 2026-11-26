@@ -1,0 +1,156 @@
+KETRO - GEMINI PROMPT FOR THE REMAINING 115 PRODUCTS
+(The first 165 photos are done. Gemini filled empty grid cells with extra items last time, so this
+prompt asks for exactly 15 different products per picture.)
+
+HOW TO USE
+1. New Gemini chat. Paste everything between ===== START and ===== END. It makes Picture 1.
+2. Type   next   for each following picture (8 pictures).
+3. Send me all the pictures here like last time - I check every cell and cut them.
+
+===== START =====
+I need product photos for 115 products, made as 8 pictures. Make ONE picture per reply,
+starting with Picture 1 now; when I write "next", make the following picture. Do not ask questions.
+
+STYLE: professional e-commerce catalogue photos for KETRO, an Indian online clothing store. Each product alone, front view, centred,
+on a plain light-grey studio background with a soft shadow. Clothes as an invisible/ghost mannequin shot (no person, no hanger).
+Exact colour, pattern and fabric as written. No text, labels, numbers or logos (except a print the description asks for).
+
+GRID RULES (very important):
+- Each picture is a grid of 5 columns x 3 rows = 15 equal cells with thin white gaps.
+- Cells are filled left-to-right, top-to-bottom in EXACTLY the listed order (row 1: items 1-5, row 2: 6-10, row 3: 11-15).
+- Every cell shows a DIFFERENT product from the list. Never repeat a product, never add products that are not in the list.
+  If a picture has fewer than 15 items, leave the remaining cells empty (plain background).
+
+PICTURE 1:
+  1. Navy Slim Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  2. Yellow Tropical Rayon Hawaiian Shirt (men's hawaiian shirt)
+  3. Camel Regular Polyester Trench Coat (women's trench coat)
+  4. Maroon Heavy Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  5. Beige Floral Cotton Blend Tube Top (women's tube top)
+  6. Light Blue Regular Denim Denim Jacket (unisex denim jacket)
+  7. Mint Green Floral Cotton Blend Tank Top (unisex tank top)
+  8. Navy Trucker Polyester Cap (unisex cap) - a hat/cap, front three-quarter view
+  9. Navy Floral Cotton Blend T-Shirt (unisex t-shirt)
+  10. Camel Fair Isle Wool Heavy Knit Sweater (men's heavy knit sweater)
+  11. Bottle Green Striped Fleece Sweatshirt (unisex sweatshirt)
+  12. Camel French Terry Sweatshirt (unisex sweatshirt)
+  13. Grey Full Length Cotton Lycra Leggings (women's leggings)
+  14. Silver Wayfarer Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  15. Dark Blue Relaxed Denim Denim Shorts (unisex denim shorts)
+
+PICTURE 2:
+  1. Navy Flip-Flop Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  2. Black Snapback Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  3. Dark Blue Regular Denim Denim Jacket (unisex denim jacket)
+  4. Skin 80D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  5. White Regular Linen Blend Linen Trousers (unisex linen trousers)
+  6. Olive Regular Nylon Parka (unisex parka)
+  7. Navy Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  8. Yellow Graphic Cotton Pique Polo Shirt (men's polo shirt) - simple original graphic print, no brand logos
+  9. Olive Regular Cotton Fleece Joggers (unisex joggers)
+  10. Maroon Cable Knit Wool Blend Heavy Knit Sweater (men's heavy knit sweater)
+  11. Navy Abstract Cotton Graphic Tee (unisex graphic tee)
+  12. White Trucker Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  13. Navy Heavy Wool Blend Thermal Top (unisex thermal top)
+  14. Green Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  15. Yellow Striped Cotton Crop Top (women's crop top)
+
+PICTURE 3:
+  1. Skin Medium Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  2. Black Heavy Wool Blend Thermal Top (unisex thermal top)
+  3. Black Rayon Maxi Dress (women's maxi dress)
+  4. White Cotton Henley Shirt (men's henley shirt)
+  5. Maroon Straight Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  6. Navy Oversized Polyester Parka (unisex parka)
+  7. Grey Relaxed Denim Denim Shorts (unisex denim shorts)
+  8. Mint Green Tie-Dye Georgette Maxi Dress (women's maxi dress)
+  9. Grey Light Thermal Knit Thermal Top (unisex thermal top)
+  10. Maroon Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  11. Light Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  12. Olive Cable Knit Wool Blend Long Cardigan (women's long cardigan)
+  13. Beige Self Design Linen Men Kurta (men's men kurta)
+  14. Grey Melange Fleece Hoodie (unisex hoodie)
+  15. Mid Blue Skinny Stretch Denim Jeans (unisex jeans)
+
+PICTURE 4:
+  1. Black Slim Stretch Denim Jeans (unisex jeans)
+  2. Coral Abstract Cotton Graphic Tee (unisex graphic tee)
+  3. Turquoise Colour-block Polyester Spandex Rash Guard (unisex rash guard)
+  4. Beige Polka Dot Cotton A-Line Skirt (women's a-line skirt)
+  5. White Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  6. Yellow Cotton Blend T-Shirt (unisex t-shirt)
+  7. Maroon Medium Thermal Knit Thermal Top (unisex thermal top)
+  8. White Colour-block Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+  9. Bottle Green Acrylic Turtleneck (unisex turtleneck)
+  10. Yellow Polka Dot Cotton Romper (women's romper)
+  11. Mid Blue Straight Stretch Denim Jeans (unisex jeans)
+  12. Sky Blue Self Design Cotton Men Kurta (men's men kurta)
+  13. Black Slim Denim Denim Jacket (unisex denim jacket)
+  14. Beige Graphic Cotton Pique Polo Shirt (men's polo shirt) - simple original graphic print, no brand logos
+  15. Camel Rib Knit Knit Dress (women's knit dress)
+
+PICTURE 5:
+  1. Beige Full Length Cotton Lycra Leggings (women's leggings)
+  2. Black Regular Genuine Leather Leather Jacket (unisex leather jacket)
+  3. White Tropical Polyester Spandex Rash Guard (unisex rash guard)
+  4. Black Polka Dot Rayon Sundress (women's sundress)
+  5. Sky Blue Floral Cotton Sundress (women's sundress)
+  6. Black Bucket Hat Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  7. Beige Checked Denim Mini Skirt (women's mini skirt)
+  8. Navy Striped Georgette Maxi Dress (women's maxi dress)
+  9. Mint Green Tropical Cotton Henley Shirt (men's henley shirt)
+  10. Sky Blue Block Print Linen Men Kurta (men's men kurta)
+  11. Denim Blue Pleated Denim Mini Skirt (women's mini skirt)
+  12. Yellow Floral Rayon Sundress (women's sundress)
+  13. Tan Flip-Flop Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  14. Yellow Viscose Camisole (women's camisole)
+  15. Black Cable Knit Acrylic Pullover (unisex pullover)
+
+PICTURE 6:
+  1. White Viscose A-Line Skirt (women's a-line skirt)
+  2. Beige Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  3. Transparent Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  4. Black Slim Polyester Quilted Puffer Coat (unisex puffer coat)
+  5. Grey Heavy Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+  6. Olive Regular Polar Fleece Fleece Jacket (unisex fleece jacket)
+  7. Khaki Slim Linen Linen Trousers (unisex linen trousers)
+  8. Nude 120D Wool Blend Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  9. White Polka Dot Viscose A-Line Skirt (women's a-line skirt)
+  10. White Colour-block Polyester Board Shorts (men's board shorts)
+  11. Olive Regular Linen Blend Linen Trousers (unisex linen trousers)
+  12. Black Regular Nylon Parka (unisex parka)
+  13. Grey Melange Acrylic Turtleneck (unisex turtleneck)
+  14. Olive Slim Nylon Parka (unisex parka)
+  15. Charcoal Open Knit Acrylic Long Cardigan (women's long cardigan)
+
+PICTURE 7:
+  1. Navy Tropical Rib Knit Crop Top (women's crop top)
+  2. Black Cable Knit Wool Blend Pullover (unisex pullover)
+  3. Navy Striped Rib Knit Knit Dress (women's knit dress)
+  4. Khaki Slim Linen Blend Linen Trousers (unisex linen trousers)
+  5. Grey Regular Denim Denim Shorts (unisex denim shorts)
+  6. Grey Medium Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+  7. Grey Oversized Denim Denim Jacket (unisex denim jacket)
+  8. Coral Floral Waffle Knit Henley Shirt (men's henley shirt)
+  9. Navy Rib Knit Wool Blend Knit Dress (women's knit dress)
+  10. Mid Blue Regular Denim Jeans (unisex jeans)
+  11. Black Regular Polyester Trench Coat (women's trench coat)
+  12. Maroon Cable Knit Wool Blend Pullover (unisex pullover)
+  13. Brown Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  14. Charcoal Acrylic Turtleneck (unisex turtleneck)
+  15. Coral Tie-Dye Cotton Sundress (women's sundress)
+
+PICTURE 8:
+  1. Beige Tie-Dye Cotton Sundress (women's sundress)
+  2. Maroon Full Length Cotton Lycra Leggings (women's leggings)
+  3. Navy Slide Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Black Oversized Denim Denim Jacket (unisex denim jacket)
+  5. Mint Green Typography Cotton Graphic Tee (unisex graphic tee) - print says 'KETRO' in bold letters
+  6. Navy Acrylic Long Cardigan (women's long cardigan)
+  7. Denim Blue Checked Denim Mini Skirt (women's mini skirt)
+  8. Black Tropical Polyester Board Shorts (men's board shorts)
+  9. Brown Slim Faux Leather Leather Jacket (unisex leather jacket)
+  10. Turquoise Striped Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+
+Now make PICTURE 1.
+===== END =====

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Something went wrong')}"></head>
+<body>
+<main class="page">
+    <div class="formbox" style="text-align:center">
+        <h1 th:text="${status == 404} ? 'Page not found' : (${status == 403} ? 'Not allowed' : 'Something went wrong')">Error</h1>
+        <p class="muted" th:text="'Error ' + ${status}">Error</p>
+        <a class="btn" th:href="@{/}">Back to the shop</a>
+    </div>
+</main>
+</body>
+</html>

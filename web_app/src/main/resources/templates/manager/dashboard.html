@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Dashboard')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <div class="section-head">
+        <div>
+            <h1>Dashboard</h1>
+            <p class="muted" th:if="${lastMonthLabel}" th:text="'Sales up to ' + ${lastMonthLabel} + ' · forecast for ' + ${forecast.forecast_month}">-</p>
+        </div>
+        <div class="row">
+            <form th:action="@{/manager/ml/refresh}" method="post"><button class="btn btn-ghost" type="submit"
+                    title="Load the latest results after running the monthly ML update">Refresh ML results</button></form>
+            <form th:action="@{/manager/ml/export}" method="post"><button class="btn btn-ghost" type="submit"
+                    title="Write all shop data as CSV files for retraining the ML models">Export data for retraining</button></form>
+        </div>
+    </div>
+
+    <div class="kpis" th:if="${lastMonth}">
+        <div class="kpi">
+            <div class="label" th:text="'Units sold · ' + ${lastMonthLabel}">Units</div>
+            <div class="value" th:text="${#numbers.formatInteger(lastMonth.units, 1, 'COMMA')}">0</div>
+            <div class="sub" th:if="${prevMonth}" th:with="ch=${(lastMonth.units - prevMonth.units) * 100.0 / prevMonth.units}">
+                <span th:class="${ch >= 0} ? 'up' : 'down'" th:text="(${ch >= 0} ? '+' : '') + ${#numbers.formatDecimal(ch, 1, 1)} + '%'">0%</span> vs previous month
+            </div>
+        </div>
+        <div class="kpi">
+            <div class="label" th:text="'Revenue · ' + ${lastMonthLabel}">Revenue</div>
+            <div class="value" th:text="'₹' + ${#numbers.formatDecimal(lastMonth.revenue / 100000.0, 1, 1)} + ' L'">0</div>
+            <div class="sub" th:if="${lastYearMonth}" th:with="ch=${(lastMonth.revenue - lastYearMonth.revenue) * 100.0 / lastYearMonth.revenue}">
+                <span th:class="${ch >= 0} ? 'up' : 'down'" th:text="(${ch >= 0} ? '+' : '') + ${#numbers.formatDecimal(ch, 1, 1)} + '%'">0%</span> vs same month last year
+            </div>
+        </div>
+        <div class="kpi">
+            <div class="label" th:text="'Forecast · ' + ${forecast.forecast_month}">Forecast</div>
+            <div class="value" th:text="${#numbers.formatInteger(forecast.units, 1, 'COMMA')}">0</div>
+            <div class="sub" th:if="${forecast.units_this_month > 0}" th:with="ch=${(forecast.units - forecast.units_this_month) * 100.0 / forecast.units_this_month}">
+                <span th:class="${ch >= 0} ? 'up' : 'down'" th:text="(${ch >= 0} ? '+' : '') + ${#numbers.formatDecimal(ch, 1, 1)} + '%'">0%</span> units vs this month
+            </div>
+        </div>
+        <div class="kpi">
+            <div class="label">Units to order</div>
+            <div class="value" th:text="${#numbers.formatInteger(forecast.to_order, 1, 'COMMA')}">0</div>
+            <div class="sub"><a th:href="@{/manager/products(filter='rising')}" th:text="${forecast.rising} + ' products with demand rising'">rising</a></div>
+        </div>
+        <div class="kpi">
+            <div class="label">Owner account</div>
+            <div class="value" th:text="'₹' + ${#numbers.formatDecimal(totals.store_balance / 10000000.0, 1, 2)} + ' Cr'">0</div>
+            <div class="sub" th:text="${#numbers.formatInteger(totals.order_count, 1, 'COMMA')} + ' orders · ' + ${#numbers.formatInteger(totals.customers, 1, 'COMMA')} + ' customers'">orders</div>
+        </div>
+    </div>
+
+    <div class="panel">
+        <h3>Units sold per month, with next month's forecast</h3>
+        <div class="chart-box"><canvas id="salesChart" aria-label="Units sold per month"></canvas></div>
+    </div>
+
+    <div class="panels" style="margin-top:16px">
+        <div class="panel">
+            <h3>By category</h3>
+            <table class="data">
+                <tr><th>Category</th><th class="num">Sold this month</th><th class="num">Forecast next month</th><th class="num">Change</th></tr>
+                <tr th:each="c : ${forecastByCategory}">
+                    <td><a th:href="@{/manager/products(category=${c.category})}" th:text="${c.category}">Cat</a></td>
+                    <td class="num" th:text="${#numbers.formatInteger(c.units_this_month, 1, 'COMMA')}">0</td>
+                    <td class="num" th:text="${#numbers.formatInteger(c.units, 1, 'COMMA')}">0</td>
+                    <td class="num" th:with="ch=${c.units_this_month > 0} ? ${(c.units - c.units_this_month) * 100.0 / c.units_this_month} : 0">
+                        <span th:class="${ch >= 0} ? 'up' : 'down'" th:text="(${ch >= 0} ? '+' : '') + ${#numbers.formatDecimal(ch, 1, 0)} + '%'">0%</span></td>
+                </tr>
+            </table>
+        </div>
+        <div class="panel">
+            <div class="section-head"><h3>Demand rising: order early</h3>
+                <a th:href="@{/manager/products(filter='rising')}">See all</a></div>
+            <table class="data">
+                <tr><th>Product</th><th class="num">Stock</th><th class="num">Forecast</th><th class="num">Order</th></tr>
+                <tr th:each="a : ${alerts}">
+                    <td><img class="thumb" th:src="@{/img/product/{id}.jpg(id=${a.product_id})}" alt="">
+                        <a th:href="@{/manager/products/{id}(id=${a.product_id})}" th:text="${a.product_name}">Product</a>
+                        <span class="up" th:text="'+' + ${#numbers.formatDecimal(a.demand_change * 100, 1, 0)} + '%'"></span></td>
+                    <td class="num" th:text="${a.stock}">0</td>
+                    <td class="num" th:text="${#numbers.formatDecimal(a.forecast_units, 1, 0)}">0</td>
+                    <td class="num"><b th:text="${a.order_now}">0</b></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script th:inline="javascript">
+    const labels = /*[[${chartLabels}]]*/ [];
+    const units = /*[[${chartUnits}]]*/ [];
+    const forecastUnits = /*[[${forecast.units}]]*/ 0;
+    const forecastMonth = /*[[${forecast.forecast_month}]]*/ '';
+    if (window.Chart && labels.length) {
+        const fLabel = forecastMonth ? new Date(forecastMonth + '-01').toLocaleString('en', {month: 'short'}) + ' ' + forecastMonth.substring(2, 4) : 'Next';
+        const allLabels = labels.concat([fLabel + ' (forecast)']);
+        const actual = units.concat([null]);
+        const forecastLine = units.map(() => null);
+        forecastLine[forecastLine.length - 1] = units[units.length - 1];
+        forecastLine.push(forecastUnits);
+        new Chart(document.getElementById('salesChart'), {
+            type: 'line',
+            data: {
+                labels: allLabels,
+                datasets: [
+                    {label: 'Units sold', data: actual, borderColor: '#2a5bd7', backgroundColor: '#2a5bd7', borderWidth: 2, pointRadius: 2, tension: 0.2},
+                    {label: 'Forecast', data: forecastLine, borderColor: '#eb6834', backgroundColor: '#eb6834', borderWidth: 2, borderDash: [6, 4], pointRadius: 4}
+                ]
+            },
+            options: {
+                maintainAspectRatio: false, interaction: {mode: 'index', intersect: false},
+                plugins: {legend: {position: 'top', align: 'end'}},
+                scales: {y: {beginAtZero: true, grid: {color: '#eeede8'}}, x: {grid: {display: false}}}
+            }
+        });
+    }
+</script>
+</body>
+</html>

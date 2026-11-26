@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Cart')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <h1>Your cart</h1>
+    <p th:if="${#lists.isEmpty(lines)}">Your cart is empty. <a th:href="@{/shop}">Continue shopping</a></p>
+    <table class="data" th:unless="${#lists.isEmpty(lines)}">
+        <tr><th>Product</th><th>Size</th><th class="num">Price</th><th>Quantity</th><th class="num">Total</th></tr>
+        <tr th:each="l : ${lines}">
+            <td><img class="thumb" th:src="@{/img/product/{id}.jpg(id=${l.product_id})}" alt="">
+                <a th:href="@{/product/{id}(id=${l.product_id})}" th:text="${l.product_name}">Product</a>
+                <div class="muted" th:if="${l.quantity > l.stock}" style="color:var(--bad)" th:text="'Only ' + ${l.stock} + ' in stock'"></div></td>
+            <td th:text="${l.size_label}">M</td>
+            <td class="num" th:text="'₹' + ${#numbers.formatInteger(l.sale_price, 1, 'COMMA')}">499</td>
+            <td>
+                <form th:action="@{/cart/update}" method="post" class="row" style="gap:6px">
+                    <input type="hidden" name="cartId" th:value="${l.cart_id}">
+                    <input type="number" name="quantity" th:value="${l.quantity}" min="0" max="10" style="width:70px" aria-label="Quantity">
+                    <button class="btn btn-ghost btn-small" style="color:var(--ink) !important" type="submit">Update</button>
+                </form>
+            </td>
+            <td class="num" th:text="'₹' + ${#numbers.formatInteger(l.line_total, 1, 'COMMA')}">499</td>
+        </tr>
+        <tr><td colspan="4"><b>Total</b></td><td class="num"><b th:text="'₹' + ${#numbers.formatInteger(total, 1, 'COMMA')}">0</b></td></tr>
+    </table>
+
+    <div class="panel" style="margin-top:20px;max-width:460px" th:unless="${#lists.isEmpty(lines)}">
+        <h3>Pay from your Ketro wallet</h3>
+        <p>Wallet balance: <b th:text="'₹' + ${#numbers.formatDecimal(customer.wallet_balance, 1, 'COMMA', 2, 'POINT')}">0</b></p>
+        <p class="muted" th:if="${customer.wallet_balance < total}">Not enough balance. <a th:href="@{/account}">Add money</a></p>
+        <form th:action="@{/checkout}" method="post">
+            <button class="btn" type="submit" th:text="'Pay ₹' + ${#numbers.formatInteger(total, 1, 'COMMA')} + ' and place order'">Pay</button>
+        </form>
+        <p class="muted">The amount moves from your wallet to the store owner's account (simulated, no real money).</p>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

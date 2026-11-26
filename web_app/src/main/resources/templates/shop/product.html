@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head(${p.product_name})}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <p class="muted"><a th:href="@{/shop(category=${p.category})}" th:text="${p.category}">Category</a> &rsaquo; <span th:text="${p.product_type}">Type</span></p>
+    <div class="product">
+        <div class="photo photo-big">
+            <img th:src="@{/img/product/{id}.jpg(id=${p.product_id})}" th:alt="${p.product_name}">
+        </div>
+        <div>
+            <h1 th:text="${p.product_name}">Product</h1>
+            <div class="muted">
+                <span th:if="${p.rating != null}"><span class="stars">&#9733;</span> <b th:text="${p.rating}">4.2</b>
+                    (<span th:text="${p.rating_count}">0</span> ratings)</span>
+                <span th:unless="${p.rating != null}">No ratings yet</span>
+                &middot; <span th:text="${p.product_id}">P0001</span>
+            </div>
+            <div class="price-big">
+                <span th:text="'₹' + ${#numbers.formatInteger(p.sale_price, 1, 'COMMA')}">499</span>
+                <s th:if="${p.discount_pct > 0}" th:text="'₹' + ${#numbers.formatInteger(p.base_price, 1, 'COMMA')}">599</s>
+                <span class="tag rising" th:if="${p.discount_pct > 0}" th:text="${#numbers.formatDecimal(p.discount_pct * 100, 1, 0)} + '% off'">off</span>
+            </div>
+            <dl class="attrs">
+                <dt>For</dt><dd th:text="${p.gender}">Unisex</dd>
+                <dt>Colour</dt><dd><span class="dot" th:style="'background:' + ${p.colour_hex}"></span><span th:text="${p.colour}">Black</span></dd>
+                <dt th:if="${p.pattern != null}">Pattern</dt><dd th:if="${p.pattern != null}" th:text="${p.pattern}">Solid</dd>
+                <dt th:if="${p.fit != null}">Fit</dt><dd th:if="${p.fit != null}" th:text="${p.fit}">Slim</dd>
+                <dt th:if="${p.fabric != null}">Fabric</dt><dd th:if="${p.fabric != null}" th:text="${p.fabric}">Cotton</dd>
+                <dt>Availability</dt>
+                <dd th:text="${p.stock > 10} ? 'In stock' : (${p.stock > 0} ? 'Only ' + ${p.stock} + ' left' : 'Out of stock')">In stock</dd>
+            </dl>
+
+            <form th:if="${me != null and me.customer}" th:action="@{/cart/add}" method="post">
+                <input type="hidden" name="productId" th:value="${p.product_id}">
+                <label>Size <span class="muted" th:if="${suggestedSize != null}" th:text="'- your usual size is ' + ${suggestedSize}"></span></label>
+                <div class="sizes">
+                    <th:block th:each="s, it : ${p.size_list}">
+                        <input type="radio" name="size" th:id="'size' + ${it.index}" th:value="${s}" th:checked="${s == suggestedSize}">
+                        <label th:for="'size' + ${it.index}" th:text="${s}" th:classappend="${s == suggestedSize} ? 'suggested'">M</label>
+                    </th:block>
+                </div>
+                <div class="row" style="margin-top:16px">
+                    <input type="number" name="quantity" value="1" min="1" max="10" style="width:80px" aria-label="Quantity">
+                    <button class="btn" type="submit" th:disabled="${p.stock <= 0}">Add to cart</button>
+                </div>
+            </form>
+            <form th:if="${me != null and me.customer}" th:action="@{/likes/toggle}" method="post" style="margin-top:10px">
+                <input type="hidden" name="productId" th:value="${p.product_id}">
+                <input type="hidden" name="back" th:value="'/product/' + ${p.product_id}">
+                <button class="btn btn-ghost" type="submit" th:text="${liked} ? '&#9829; Liked' : '&#9825; Like'">Like</button>
+            </form>
+            <p th:if="${me == null}"><a class="btn" th:href="@{/login(next='/product/' + ${p.product_id})}">Log in to buy</a></p>
+
+            <details>
+                <summary>Size guide</summary>
+                <table class="sizeguide" th:if="${sizeSystem == 'letter'}">
+                    <tr><th>Size</th><th>XS</th><th>S</th><th>M</th><th>L</th><th>XL</th><th>XXL</th></tr>
+                    <tr><td>Chest (cm)</td><td>86-90</td><td>91-96</td><td>97-102</td><td>103-108</td><td>109-114</td><td>115-120</td></tr>
+                    <tr><td>Waist (cm)</td><td>71-75</td><td>76-81</td><td>82-87</td><td>88-93</td><td>94-99</td><td>100-106</td></tr>
+                </table>
+                <table class="sizeguide" th:if="${sizeSystem == 'waist'}">
+                    <tr><th>Size</th><th>26</th><th>28</th><th>30</th><th>32</th><th>34</th><th>36</th><th>38</th></tr>
+                    <tr><td>Waist (cm)</td><td>66</td><td>71</td><td>76</td><td>81</td><td>86</td><td>91</td><td>97</td></tr>
+                </table>
+                <table class="sizeguide" th:if="${sizeSystem == 'shoe'}">
+                    <tr><th>UK</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th></tr>
+                    <tr><td>EU</td><td>38</td><td>39</td><td>40-41</td><td>42</td><td>43</td><td>44</td><td>45</td></tr>
+                    <tr><td>Foot (cm)</td><td>24.1</td><td>24.8</td><td>25.4</td><td>26.2</td><td>27.1</td><td>27.9</td><td>28.8</td></tr>
+                </table>
+                <p class="muted" th:if="${sizeSystem == 'free'}">One size fits most (adjustable).</p>
+                <p class="muted">Between two sizes? Pick the bigger one for a relaxed fit. Measure over light clothing.</p>
+            </details>
+        </div>
+    </div>
+
+    <h2>Ratings and reviews</h2>
+    <div class="panels">
+        <div class="panel">
+            <div th:if="${#lists.isEmpty(breakdown)}" class="muted">No ratings yet.</div>
+            <div th:unless="${#lists.isEmpty(breakdown)}" th:with="total=${#aggregates.sum(breakdown.![n])}">
+                <div th:each="b : ${breakdown}" class="row" style="align-items:center;margin:4px 0">
+                    <span style="width:42px" th:text="${b.stars.intValue()} + ' &#9733;'">5</span>
+                    <div class="bar" style="flex:1"><span th:style="'width:' + ${b.n * 100 / total} + '%'"></span></div>
+                    <span class="muted" style="width:40px;text-align:right" th:text="${b.n}">0</span>
+                </div>
+            </div>
+        </div>
+        <div class="panel">
+            <div th:if="${#lists.isEmpty(reviews)}" class="muted">Be the first to rate this product after buying it.</div>
+            <div th:each="r : ${reviews}" style="padding:6px 0;border-bottom:1px solid var(--line)">
+                <span class="stars" th:text="${#strings.repeat('★', r.rating.intValue())}">★★★★</span>
+                <span class="muted" th:text="'Size ' + ${r.size_label} + ' · ' + ${#dates.format(r.order_date, 'dd MMM yyyy')}">Size M</span>
+            </div>
+        </div>
+    </div>
+
+    <h2 th:unless="${#lists.isEmpty(similar)}">You may also like</h2>
+    <div class="grid">
+        <th:block th:each="s : ${similar}"><a th:replace="~{fragments :: card(${s})}"></a></th:block>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

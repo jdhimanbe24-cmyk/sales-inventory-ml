@@ -1,0 +1,281 @@
+product_id,style_id,category,type,gender,product_name,colour,pattern,fit,fabric,sizes,base_price,launch_month
+P0001,S0060,Summer Tops,Graphic Tee,Unisex,White Anime Cotton Graphic Tee,White,Anime,,Cotton,XS|S|M|L|XL|XXL,399,2026-01
+P0002,S0098,Swimwear,Swimsuit,Women,Red Striped Nylon Spandex Swimsuit,Red,Striped,,Nylon Spandex,XS|S|M|L|XL|XXL,1899,2023-10
+P0003,S0132,Winter Innerwear & Hosiery,Thermal Set,Unisex,Grey Medium Wool Blend Thermal Set,Grey,Medium,,Wool Blend,XS|S|M|L|XL|XXL,499,2024-10
+P0004,S0172,Winter Outerwear,Bomber Jacket,Unisex,Charcoal Slim Polyester Bomber Jacket,Charcoal,,Slim,Polyester,XS|S|M|L|XL|XXL,1999,2023-10
+P0005,S0139,Winter Knitwear & Tops,Flannel Shirt,Men,Red Checked Cotton Flannel Flannel Shirt,Red,Checked,,Cotton Flannel,XS|S|M|L|XL|XXL,1099,2023-10
+P0006,S0066,Summer Tops,Henley Shirt,Men,Yellow Cotton Henley Shirt,Yellow,Solid,,Cotton,XS|S|M|L|XL|XXL,799,2023-10
+P0007,S0146,Winter Knitwear & Tops,Hoodie,Unisex,Maroon Striped Fleece Hoodie,Maroon,Striped,,Fleece,XS|S|M|L|XL|XXL,1599,2023-10
+P0008,S0111,Winter Bottoms,Joggers,Unisex,Maroon Slim Cotton Fleece Joggers,Maroon,,Slim,Cotton Fleece,XS|S|M|L|XL|XXL,799,2024-08
+P0009,S0028,Summer Accessories,Sandals,Unisex,Black Strappy Synthetic Sandals,Black,Strappy,,Synthetic,5|6|7|8|9|10|11,1199,2023-10
+P0010,S0142,Winter Knitwear & Tops,Heavy Knit Sweater,Men,Charcoal Wool Heavy Knit Sweater,Charcoal,Solid,,Wool,XS|S|M|L|XL|XXL,1799,2023-10
+P0011,S0107,Winter Bottoms,Jeggings,Women,Mid Blue High-Rise Skinny Stretch Denim Jeggings,Mid Blue,,High-Rise Skinny,Stretch Denim,XS|S|M|L|XL|XXL,599,2023-10
+P0012,S0013,Dresses,Sundress,Women,Mint Green Floral Rayon Sundress,Mint Green,Floral,,Rayon,XS|S|M|L|XL|XXL,799,2025-08
+P0013,S0123,Winter Bottoms,Tracksuit,Unisex,Black Straight Polyester Tracksuit,Black,,Straight,Polyester,XS|S|M|L|XL|XXL,1599,2023-10
+P0014,S0110,Winter Bottoms,Joggers,Unisex,Navy Relaxed French Terry Joggers,Navy,,Relaxed,French Terry,XS|S|M|L|XL|XXL,699,2025-03
+P0015,S0065,Summer Tops,Henley Shirt,Men,White Floral Waffle Knit Henley Shirt,White,Floral,,Waffle Knit,XS|S|M|L|XL|XXL,699,2023-10
+P0016,S0108,Winter Bottoms,Jeggings,Women,Light Blue Skinny Stretch Denim Jeggings,Light Blue,,Skinny,Stretch Denim,XS|S|M|L|XL|XXL,599,2023-10
+P0017,S0040,Summer Bottoms,Cargo Shorts,Men,Khaki Relaxed Cotton Twill Cargo Shorts,Khaki,,Relaxed,Cotton Twill,28|30|32|34|36|38,899,2023-10
+P0018,S0003,Dresses,Maxi Dress,Women,Beige Polka Dot Georgette Maxi Dress,Beige,Polka Dot,,Georgette,XS|S|M|L|XL|XXL,1799,2023-10
+P0019,S0094,Swimwear,Rash Guard,Unisex,Black Striped Polyester Spandex Rash Guard,Black,Striped,,Polyester Spandex,XS|S|M|L|XL|XXL,1399,2023-10
+P0020,S0017,Summer Accessories,Cap,Unisex,White Bucket Hat Cotton Cap,White,Bucket Hat,,Cotton,Free Size,599,2024-04
+P0021,S0183,Winter Outerwear,Parka,Unisex,Black Slim Polyester Parka,Black,,Slim,Polyester,XS|S|M|L|XL|XXL,3199,2023-10
+P0022,S0181,Winter Outerwear,Parka,Unisex,Charcoal Regular Nylon Parka,Charcoal,,Regular,Nylon,XS|S|M|L|XL|XXL,3899,2023-10
+P0023,S0107,Winter Bottoms,Jeggings,Women,Grey High-Rise Skinny Stretch Denim Jeggings,Grey,,High-Rise Skinny,Stretch Denim,XS|S|M|L|XL|XXL,699,2023-10
+P0024,S0136,Winter Innerwear & Hosiery,Thermal Top,Unisex,Black Light Wool Blend Thermal Top,Black,Light,,Wool Blend,XS|S|M|L|XL|XXL,599,2023-10
+P0025,S0041,Summer Bottoms,Cargo Shorts,Men,Olive Slim Cotton Twill Cargo Shorts,Olive,,Slim,Cotton Twill,28|30|32|34|36|38,899,2023-10
+P0026,S0001,Dresses,Maxi Dress,Women,Sky Blue Floral Georgette Maxi Dress,Sky Blue,Floral,,Georgette,XS|S|M|L|XL|XXL,1699,2023-10
+P0027,S0045,Summer Bottoms,Linen Trousers,Unisex,Khaki Regular Linen Blend Linen Trousers,Khaki,,Regular,Linen Blend,28|30|32|34|36|38,1099,2023-10
+P0028,S0016,Dresses,Sundress,Women,Coral Tie-Dye Rayon Sundress,Coral,Tie-Dye,,Rayon,XS|S|M|L|XL|XXL,899,2023-10
+P0029,S0107,Winter Bottoms,Jeggings,Women,Black High-Rise Skinny Stretch Denim Jeggings,Black,,High-Rise Skinny,Stretch Denim,XS|S|M|L|XL|XXL,799,2023-10
+P0030,S0185,Winter Outerwear,Puffer Coat,Unisex,Beige Regular Polyester Quilted Puffer Coat,Beige,,Regular,Polyester Quilted,XS|S|M|L|XL|XXL,2399,2025-08
+P0031,S0041,Summer Bottoms,Cargo Shorts,Men,White Slim Cotton Twill Cargo Shorts,White,,Slim,Cotton Twill,28|30|32|34|36|38,499,2026-05
+P0032,S0087,Swimwear,Bikini,Women,White Nylon Spandex Bikini,White,Solid,,Nylon Spandex,XS|S|M|L|XL|XXL,1399,2026-03
+P0033,S0037,Summer Bottoms,A-Line Skirt,Women,White Cotton A-Line Skirt,White,Solid,,Cotton,XS|S|M|L|XL|XXL,699,2023-10
+P0034,S0103,Winter Bottoms,Jeans,Unisex,Black Skinny Denim Jeans,Black,,Skinny,Denim,28|30|32|34|36|38,1899,2023-10
+P0035,S0027,Summer Accessories,Sandals,Unisex,Navy Strappy Leather Sandals,Navy,Strappy,,Leather,5|6|7|8|9|10|11,599,2023-10
+P0036,S0061,Summer Tops,Graphic Tee,Unisex,Sky Blue Graphic Cotton Graphic Tee,Sky Blue,Graphic,,Cotton,XS|S|M|L|XL|XXL,299,2023-10
+P0037,S0078,Summer Tops,T-Shirt,Unisex,Sky Blue Striped Cotton T-Shirt,Sky Blue,Striped,,Cotton,XS|S|M|L|XL|XXL,399,2023-10
+P0038,S0063,Summer Tops,Hawaiian Shirt,Men,Coral Floral Rayon Hawaiian Shirt,Coral,Floral,,Rayon,XS|S|M|L|XL|XXL,1199,2023-10
+P0039,S0027,Summer Accessories,Sandals,Unisex,Tan Strappy Leather Sandals,Tan,Strappy,,Leather,5|6|7|8|9|10|11,699,2023-10
+P0040,S0162,Winter Knitwear & Tops,Sweatshirt,Unisex,Charcoal Striped Fleece Sweatshirt,Charcoal,Striped,,Fleece,XS|S|M|L|XL|XXL,1099,2023-10
+P0041,S0009,Dresses,Romper,Women,White Polka Dot Cotton Romper,White,Polka Dot,,Cotton,XS|S|M|L|XL|XXL,999,2023-10
+P0042,S0184,Winter Outerwear,Puffer Coat,Unisex,Tan Oversized Polyester Quilted Puffer Coat,Tan,,Oversized,Polyester Quilted,XS|S|M|L|XL|XXL,2099,2023-10
+P0043,S0124,Winter Innerwear & Hosiery,Stockings,Women,Skin 120D Nylon Stockings,Skin,120D,,Nylon,XS|S|M|L|XL|XXL,399,2023-10
+P0044,S0027,Summer Accessories,Sandals,Unisex,Brown Strappy Leather Sandals,Brown,Strappy,,Leather,5|6|7|8|9|10|11,899,2023-10
+P0045,S0100,Winter Bottoms,Corduroy Trousers,Men,Black Regular Corduroy Corduroy Trousers,Black,,Regular,Corduroy,28|30|32|34|36|38,1499,2023-10
+P0046,S0170,Winter Outerwear,Bomber Jacket,Unisex,Beige Regular Nylon Bomber Jacket,Beige,,Regular,Nylon,XS|S|M|L|XL|XXL,1899,2023-10
+P0047,S0149,Winter Knitwear & Tops,Knit Dress,Women,Black Striped Rib Knit Knit Dress,Black,Striped,,Rib Knit,XS|S|M|L|XL|XXL,999,2025-03
+P0048,S0073,Summer Tops,Polo Shirt,Men,White Striped Cotton Pique Polo Shirt,White,Striped,,Cotton Pique,XS|S|M|L|XL|XXL,699,2023-10
+P0049,S0134,Winter Innerwear & Hosiery,Thermal Top,Unisex,Grey Heavy Wool Blend Thermal Top,Grey,Heavy,,Wool Blend,XS|S|M|L|XL|XXL,399,2023-10
+P0050,S0045,Summer Bottoms,Linen Trousers,Unisex,Navy Regular Linen Blend Linen Trousers,Navy,,Regular,Linen Blend,28|30|32|34|36|38,1199,2023-10
+P0051,S0014,Dresses,Sundress,Women,Sky Blue Polka Dot Rayon Sundress,Sky Blue,Polka Dot,,Rayon,XS|S|M|L|XL|XXL,699,2023-10
+P0052,S0033,Summer Bottoms,A-Line Skirt,Women,Yellow Floral Viscose A-Line Skirt,Yellow,Floral,,Viscose,XS|S|M|L|XL|XXL,999,2023-10
+P0053,S0057,Summer Tops,Crop Top,Women,Black Tropical Cotton Crop Top,Black,Tropical,,Cotton,XS|S|M|L|XL|XXL,299,2024-02
+P0054,S0008,Dresses,Romper,Women,Black Floral Linen Blend Romper,Black,Floral,,Linen Blend,XS|S|M|L|XL|XXL,999,2023-10
+P0055,S0164,Winter Knitwear & Tops,Sweatshirt,Unisex,Black Typography Fleece Sweatshirt,Black,Typography,,Fleece,XS|S|M|L|XL|XXL,1199,2025-12
+P0056,S0084,Summer Tops,Tube Top,Women,Yellow Floral Rib Knit Tube Top,Yellow,Floral,,Rib Knit,XS|S|M|L|XL|XXL,399,2023-10
+P0057,S0016,Dresses,Sundress,Women,White Tie-Dye Rayon Sundress,White,Tie-Dye,,Rayon,XS|S|M|L|XL|XXL,1099,2023-10
+P0058,S0030,Summer Accessories,Sunglasses,Unisex,Tortoise Wayfarer Metal Sunglasses,Tortoise,Wayfarer,,Metal,Free Size,1099,2024-06
+P0059,S0154,Winter Knitwear & Tops,Long Cardigan,Women,Maroon Wool Blend Long Cardigan,Maroon,Solid,,Wool Blend,XS|S|M|L|XL|XXL,1099,2023-10
+P0060,S0082,Summer Tops,Tank Top,Unisex,White Striped Cotton Tank Top,White,Striped,,Cotton,XS|S|M|L|XL|XXL,499,2023-10
+P0061,S0029,Summer Accessories,Sunglasses,Unisex,Black Aviator Polycarbonate Sunglasses,Black,Aviator,,Polycarbonate,Free Size,799,2023-10
+P0062,S0126,Winter Innerwear & Hosiery,Stockings,Women,Navy 80D Nylon Stockings,Navy,80D,,Nylon,XS|S|M|L|XL|XXL,399,2023-10
+P0063,S0119,Winter Bottoms,Tracksuit,Unisex,Maroon Regular Cotton Fleece Tracksuit,Maroon,,Regular,Cotton Fleece,XS|S|M|L|XL|XXL,1199,2023-10
+P0064,S0143,Winter Knitwear & Tops,Heavy Knit Sweater,Men,Maroon Wool Blend Heavy Knit Sweater,Maroon,Solid,,Wool Blend,XS|S|M|L|XL|XXL,1899,2025-07
+P0065,S0054,Summer Tops,Crop Top,Women,Black Floral Cotton Crop Top,Black,Floral,,Cotton,XS|S|M|L|XL|XXL,699,2023-10
+P0066,S0064,Summer Tops,Hawaiian Shirt,Men,Beige Tropical Rayon Hawaiian Shirt,Beige,Tropical,,Rayon,XS|S|M|L|XL|XXL,699,2023-10
+P0067,S0152,Winter Knitwear & Tops,Long Cardigan,Women,Olive Open Knit Wool Blend Long Cardigan,Olive,Open Knit,,Wool Blend,XS|S|M|L|XL|XXL,1499,2026-01
+P0068,S0081,Summer Tops,Tank Top,Unisex,Mint Green Cotton Tank Top,Mint Green,Solid,,Cotton,XS|S|M|L|XL|XXL,399,2024-08
+P0069,S0053,Summer Tops,Camisole,Women,Mint Green Viscose Camisole,Mint Green,Solid,,Viscose,XS|S|M|L|XL|XXL,499,2023-10
+P0070,S0107,Winter Bottoms,Jeggings,Women,Dark Blue High-Rise Skinny Stretch Denim Jeggings,Dark Blue,,High-Rise Skinny,Stretch Denim,XS|S|M|L|XL|XXL,599,2023-10
+P0071,S0176,Winter Outerwear,Fleece Jacket,Unisex,Tan Regular Polar Fleece Fleece Jacket,Tan,,Regular,Polar Fleece,XS|S|M|L|XL|XXL,1799,2023-10
+P0072,S0049,Summer Bottoms,Linen Trousers,Unisex,Olive Slim Linen Blend Linen Trousers,Olive,,Slim,Linen Blend,28|30|32|34|36|38,1399,2023-10
+P0073,S0181,Winter Outerwear,Parka,Unisex,Beige Regular Nylon Parka,Beige,,Regular,Nylon,XS|S|M|L|XL|XXL,2699,2023-10
+P0074,S0018,Summer Accessories,Cap,Unisex,Navy Bucket Hat Polyester Cap,Navy,Bucket Hat,,Polyester,Free Size,599,2023-10
+P0075,S0025,Summer Accessories,Sandals,Unisex,Navy Sports Leather Sandals,Navy,Sports,,Leather,5|6|7|8|9|10|11,1199,2023-10
+P0076,S0177,Winter Outerwear,Fleece Jacket,Unisex,Olive Slim Polar Fleece Fleece Jacket,Olive,,Slim,Polar Fleece,XS|S|M|L|XL|XXL,1899,2023-10
+P0077,S0113,Winter Bottoms,Joggers,Unisex,Maroon Straight Cotton Fleece Joggers,Maroon,,Straight,Cotton Fleece,XS|S|M|L|XL|XXL,799,2023-10
+P0078,S0120,Winter Bottoms,Tracksuit,Unisex,Brown Relaxed Polyester Tracksuit,Brown,,Relaxed,Polyester,XS|S|M|L|XL|XXL,1199,2023-10
+P0079,S0085,Summer Tops,Tube Top,Women,Beige Graphic Cotton Blend Tube Top,Beige,Graphic,,Cotton Blend,XS|S|M|L|XL|XXL,499,2023-10
+P0080,S0097,Swimwear,Swimsuit,Women,Coral Polyester Swimsuit,Coral,Solid,,Polyester,XS|S|M|L|XL|XXL,1799,2023-10
+P0081,S0105,Winter Bottoms,Jeans,Unisex,Grey Slim Stretch Denim Jeans,Grey,,Slim,Stretch Denim,28|30|32|34|36|38,1199,2024-08
+P0082,S0002,Dresses,Maxi Dress,Women,Navy Floral Rayon Maxi Dress,Navy,Floral,,Rayon,XS|S|M|L|XL|XXL,1499,2023-10
+P0083,S0108,Winter Bottoms,Jeggings,Women,Black Skinny Stretch Denim Jeggings,Black,,Skinny,Stretch Denim,XS|S|M|L|XL|XXL,599,2023-10
+P0084,S0088,Swimwear,Bikini,Women,White Striped Nylon Spandex Bikini,White,Striped,,Nylon Spandex,XS|S|M|L|XL|XXL,999,2023-10
+P0085,S0168,Winter Knitwear & Tops,Turtleneck,Unisex,Black Wool Blend Turtleneck,Black,Solid,,Wool Blend,XS|S|M|L|XL|XXL,699,2023-10
+P0086,S0039,Summer Bottoms,Cargo Shorts,Men,Olive Regular Cotton Twill Cargo Shorts,Olive,,Regular,Cotton Twill,28|30|32|34|36|38,799,2024-06
+P0087,S0089,Swimwear,Bikini,Women,Navy Tropical Nylon Spandex Bikini,Navy,Tropical,,Nylon Spandex,XS|S|M|L|XL|XXL,999,2025-09
+P0088,S0116,Winter Bottoms,Leggings,Women,Black Ankle Length Fleece-lined Leggings,Black,,Ankle Length,Fleece-lined,XS|S|M|L|XL|XXL,599,2025-10
+P0089,S0072,Summer Tops,Polo Shirt,Men,Black Cotton Pique Polo Shirt,Black,Solid,,Cotton Pique,XS|S|M|L|XL|XXL,499,2023-10
+P0090,S0166,Winter Knitwear & Tops,Turtleneck,Unisex,Grey Melange Rib Knit Acrylic Turtleneck,Grey Melange,Rib Knit,,Acrylic,XS|S|M|L|XL|XXL,599,2023-10
+P0091,S0011,Dresses,Romper,Women,Sky Blue Striped Cotton Romper,Sky Blue,Striped,,Cotton,XS|S|M|L|XL|XXL,1199,2023-10
+P0092,S0032,Summer Bottoms,A-Line Skirt,Women,White Floral Cotton A-Line Skirt,White,Floral,,Cotton,XS|S|M|L|XL|XXL,499,2023-10
+P0093,S0178,Winter Outerwear,Leather Jacket,Unisex,Brown Regular Genuine Leather Leather Jacket,Brown,,Regular,Genuine Leather,XS|S|M|L|XL|XXL,3599,2023-10
+P0094,S0026,Summer Accessories,Sandals,Unisex,Tan Sports Synthetic Sandals,Tan,Sports,,Synthetic,5|6|7|8|9|10|11,899,2023-10
+P0095,S0138,Winter Knitwear & Tops,Flannel Shirt,Men,Navy Buffalo Check Cotton Flannel Flannel Shirt,Navy,Buffalo Check,,Cotton Flannel,XS|S|M|L|XL|XXL,799,2023-10
+P0096,S0074,Summer Tops,Polo Shirt,Men,Coral Tropical Cotton Pique Polo Shirt,Coral,Tropical,,Cotton Pique,XS|S|M|L|XL|XXL,799,2023-10
+P0097,S0187,Winter Outerwear,Trench Coat,Women,Beige Belted Cotton Gabardine Trench Coat,Beige,,Belted,Cotton Gabardine,XS|S|M|L|XL|XXL,2099,2023-10
+P0098,S0004,Dresses,Maxi Dress,Women,Yellow Polka Dot Rayon Maxi Dress,Yellow,Polka Dot,,Rayon,XS|S|M|L|XL|XXL,1199,2025-07
+P0099,S0112,Winter Bottoms,Joggers,Unisex,Grey Slim French Terry Joggers,Grey,,Slim,French Terry,XS|S|M|L|XL|XXL,699,2023-10
+P0100,S0029,Summer Accessories,Sunglasses,Unisex,Silver Aviator Polycarbonate Sunglasses,Silver,Aviator,,Polycarbonate,Free Size,1199,2024-10
+P0101,S0133,Winter Innerwear & Hosiery,Thermal Top,Unisex,Navy Heavy Thermal Knit Thermal Top,Navy,Heavy,,Thermal Knit,XS|S|M|L|XL|XXL,499,2023-10
+P0102,S0087,Swimwear,Bikini,Women,Black Nylon Spandex Bikini,Black,Solid,,Nylon Spandex,XS|S|M|L|XL|XXL,1599,2023-10
+P0103,S0150,Winter Knitwear & Tops,Long Cardigan,Women,Bottle Green Cable Knit Wool Blend Long Cardigan,Bottle Green,Cable Knit,,Wool Blend,XS|S|M|L|XL|XXL,1199,2023-10
+P0104,S0098,Swimwear,Swimsuit,Women,Navy Striped Nylon Spandex Swimsuit,Navy,Striped,,Nylon Spandex,XS|S|M|L|XL|XXL,1299,2023-10
+P0105,S0157,Winter Knitwear & Tops,Pullover,Unisex,Maroon Acrylic Pullover,Maroon,Solid,,Acrylic,XS|S|M|L|XL|XXL,1399,2023-10
+P0106,S0099,Swimwear,Swimsuit,Women,Red Striped Polyester Swimsuit,Red,Striped,,Polyester,XS|S|M|L|XL|XXL,1799,2023-10
+P0107,S0138,Winter Knitwear & Tops,Flannel Shirt,Men,Grey Buffalo Check Cotton Flannel Flannel Shirt,Grey,Buffalo Check,,Cotton Flannel,XS|S|M|L|XL|XXL,799,2023-10
+P0108,S0046,Summer Bottoms,Linen Trousers,Unisex,Black Relaxed Linen Linen Trousers,Black,,Relaxed,Linen,28|30|32|34|36|38,799,2023-10
+P0109,S0091,Swimwear,Board Shorts,Men,Red Polyester Board Shorts,Red,Solid,,Polyester,XS|S|M|L|XL|XXL,999,2023-10
+P0110,S0062,Summer Tops,Graphic Tee,Unisex,Sky Blue Typography Cotton Graphic Tee,Sky Blue,Typography,,Cotton,XS|S|M|L|XL|XXL,499,2023-10
+P0111,S0094,Swimwear,Rash Guard,Unisex,Coral Striped Polyester Spandex Rash Guard,Coral,Striped,,Polyester Spandex,XS|S|M|L|XL|XXL,1199,2024-10
+P0112,S0012,Dresses,Sundress,Women,Beige Floral Cotton Sundress,Beige,Floral,,Cotton,XS|S|M|L|XL|XXL,1199,2023-10
+P0113,S0088,Swimwear,Bikini,Women,Turquoise Striped Nylon Spandex Bikini,Turquoise,Striped,,Nylon Spandex,XS|S|M|L|XL|XXL,1299,2023-10
+P0114,S0163,Winter Knitwear & Tops,Sweatshirt,Unisex,Olive Striped French Terry Sweatshirt,Olive,Striped,,French Terry,XS|S|M|L|XL|XXL,1099,2023-10
+P0115,S0166,Winter Knitwear & Tops,Turtleneck,Unisex,Charcoal Rib Knit Acrylic Turtleneck,Charcoal,Rib Knit,,Acrylic,XS|S|M|L|XL|XXL,699,2023-10
+P0116,S0003,Dresses,Maxi Dress,Women,Yellow Polka Dot Georgette Maxi Dress,Yellow,Polka Dot,,Georgette,XS|S|M|L|XL|XXL,1399,2023-10
+P0117,S0152,Winter Knitwear & Tops,Long Cardigan,Women,Charcoal Open Knit Wool Blend Long Cardigan,Charcoal,Open Knit,,Wool Blend,XS|S|M|L|XL|XXL,999,2023-10
+P0118,S0171,Winter Outerwear,Bomber Jacket,Unisex,Tan Regular Polyester Bomber Jacket,Tan,,Regular,Polyester,XS|S|M|L|XL|XXL,2299,2026-06
+P0119,S0154,Winter Knitwear & Tops,Long Cardigan,Women,Grey Melange Wool Blend Long Cardigan,Grey Melange,Solid,,Wool Blend,XS|S|M|L|XL|XXL,1099,2023-10
+P0120,S0129,Winter Innerwear & Hosiery,Thermal Bottom,Unisex,Maroon Medium Thermal Knit Thermal Bottom,Maroon,Medium,,Thermal Knit,XS|S|M|L|XL|XXL,599,2023-10
+P0121,S0095,Swimwear,Rash Guard,Unisex,Black Tropical Polyester Spandex Rash Guard,Black,Tropical,,Polyester Spandex,XS|S|M|L|XL|XXL,1099,2023-10
+P0122,S0044,Summer Bottoms,Linen Trousers,Unisex,Light Blue Regular Linen Linen Trousers,Light Blue,,Regular,Linen,28|30|32|34|36|38,1499,2023-10
+P0123,S0131,Winter Innerwear & Hosiery,Thermal Set,Unisex,Navy Medium Thermal Knit Thermal Set,Navy,Medium,,Thermal Knit,XS|S|M|L|XL|XXL,999,2023-10
+P0124,S0055,Summer Tops,Crop Top,Women,Sky Blue Graphic Rib Knit Crop Top,Sky Blue,Graphic,,Rib Knit,XS|S|M|L|XL|XXL,699,2023-10
+P0125,S0172,Winter Outerwear,Bomber Jacket,Unisex,Maroon Slim Polyester Bomber Jacket,Maroon,,Slim,Polyester,XS|S|M|L|XL|XXL,1499,2023-10
+P0126,S0123,Winter Bottoms,Tracksuit,Unisex,Brown Straight Polyester Tracksuit,Brown,,Straight,Polyester,XS|S|M|L|XL|XXL,1799,2023-10
+P0127,S0177,Winter Outerwear,Fleece Jacket,Unisex,Charcoal Slim Polar Fleece Fleece Jacket,Charcoal,,Slim,Polar Fleece,XS|S|M|L|XL|XXL,1599,2023-10
+P0128,S0165,Winter Knitwear & Tops,Sweatshirt,Unisex,Olive Typography French Terry Sweatshirt,Olive,Typography,,French Terry,XS|S|M|L|XL|XXL,999,2023-10
+P0129,S0030,Summer Accessories,Sunglasses,Unisex,Black Wayfarer Metal Sunglasses,Black,Wayfarer,,Metal,Free Size,1399,2024-11
+P0130,S0147,Winter Knitwear & Tops,Knit Dress,Women,Charcoal Rib Knit Wool Blend Knit Dress,Charcoal,Rib Knit,,Wool Blend,XS|S|M|L|XL|XXL,1499,2023-10
+P0131,S0159,Winter Knitwear & Tops,Sweatshirt,Unisex,Black Graphic Fleece Sweatshirt,Black,Graphic,,Fleece,XS|S|M|L|XL|XXL,699,2023-10
+P0132,S0049,Summer Bottoms,Linen Trousers,Unisex,Light Blue Slim Linen Blend Linen Trousers,Light Blue,,Slim,Linen Blend,28|30|32|34|36|38,1299,2023-10
+P0133,S0160,Winter Knitwear & Tops,Sweatshirt,Unisex,Olive Fleece Sweatshirt,Olive,Solid,,Fleece,XS|S|M|L|XL|XXL,699,2023-10
+P0134,S0010,Dresses,Romper,Women,Mint Green Cotton Romper,Mint Green,Solid,,Cotton,XS|S|M|L|XL|XXL,899,2026-04
+P0135,S0162,Winter Knitwear & Tops,Sweatshirt,Unisex,Grey Melange Striped Fleece Sweatshirt,Grey Melange,Striped,,Fleece,XS|S|M|L|XL|XXL,1199,2024-11
+P0136,S0070,Summer Tops,Men Kurta,Men,Maroon Self Design Linen Men Kurta,Maroon,Self Design,,Linen,XS|S|M|L|XL|XXL,599,2025-11
+P0137,S0057,Summer Tops,Crop Top,Women,White Tropical Cotton Crop Top,White,Tropical,,Cotton,XS|S|M|L|XL|XXL,499,2026-04
+P0138,S0052,Summer Tops,Camisole,Women,Beige Graphic Cotton Camisole,Beige,Graphic,,Cotton,XS|S|M|L|XL|XXL,299,2023-10
+P0139,S0173,Winter Outerwear,Denim Jacket,Unisex,Dark Blue Oversized Denim Denim Jacket,Dark Blue,,Oversized,Denim,XS|S|M|L|XL|XXL,1599,2023-10
+P0140,S0169,Winter Outerwear,Bomber Jacket,Unisex,Navy Oversized Nylon Bomber Jacket,Navy,,Oversized,Nylon,XS|S|M|L|XL|XXL,1999,2023-10
+P0141,S0050,Summer Bottoms,Mini Skirt,Women,Black Checked Denim Mini Skirt,Black,Checked,,Denim,XS|S|M|L|XL|XXL,499,2023-10
+P0142,S0005,Dresses,Maxi Dress,Women,Yellow Rayon Maxi Dress,Yellow,Solid,,Rayon,XS|S|M|L|XL|XXL,1099,2023-10
+P0143,S0139,Winter Knitwear & Tops,Flannel Shirt,Men,Brown Checked Cotton Flannel Flannel Shirt,Brown,Checked,,Cotton Flannel,XS|S|M|L|XL|XXL,699,2023-10
+P0144,S0101,Winter Bottoms,Corduroy Trousers,Men,Navy Relaxed Corduroy Corduroy Trousers,Navy,,Relaxed,Corduroy,28|30|32|34|36|38,1299,2023-10
+P0145,S0076,Summer Tops,T-Shirt,Unisex,Coral Graphic Cotton Blend T-Shirt,Coral,Graphic,,Cotton Blend,XS|S|M|L|XL|XXL,499,2023-10
+P0146,S0124,Winter Innerwear & Hosiery,Stockings,Women,Black 120D Nylon Stockings,Black,120D,,Nylon,XS|S|M|L|XL|XXL,199,2023-10
+P0147,S0144,Winter Knitwear & Tops,Hoodie,Unisex,Black Graphic Fleece Hoodie,Black,Graphic,,Fleece,XS|S|M|L|XL|XXL,1099,2023-10
+P0148,S0023,Summer Accessories,Sandals,Unisex,Brown Flip-Flop Synthetic Sandals,Brown,Flip-Flop,,Synthetic,5|6|7|8|9|10|11,1199,2023-10
+P0149,S0082,Summer Tops,Tank Top,Unisex,Coral Striped Cotton Tank Top,Coral,Striped,,Cotton,XS|S|M|L|XL|XXL,499,2023-10
+P0150,S0184,Winter Outerwear,Puffer Coat,Unisex,Charcoal Oversized Polyester Quilted Puffer Coat,Charcoal,,Oversized,Polyester Quilted,XS|S|M|L|XL|XXL,3299,2023-10
+P0151,S0028,Summer Accessories,Sandals,Unisex,Tan Strappy Synthetic Sandals,Tan,Strappy,,Synthetic,5|6|7|8|9|10|11,1199,2026-01
+P0152,S0185,Winter Outerwear,Puffer Coat,Unisex,Navy Regular Polyester Quilted Puffer Coat,Navy,,Regular,Polyester Quilted,XS|S|M|L|XL|XXL,3799,2024-10
+P0153,S0079,Summer Tops,T-Shirt,Unisex,White Striped Cotton Blend T-Shirt,White,Striped,,Cotton Blend,XS|S|M|L|XL|XXL,599,2023-10
+P0154,S0127,Winter Innerwear & Hosiery,Stockings,Women,Skin 80D Wool Blend Stockings,Skin,80D,,Wool Blend,XS|S|M|L|XL|XXL,199,2023-10
+P0155,S0089,Swimwear,Bikini,Women,Red Tropical Nylon Spandex Bikini,Red,Tropical,,Nylon Spandex,XS|S|M|L|XL|XXL,1599,2023-10
+P0156,S0119,Winter Bottoms,Tracksuit,Unisex,Brown Regular Cotton Fleece Tracksuit,Brown,,Regular,Cotton Fleece,XS|S|M|L|XL|XXL,1199,2026-01
+P0157,S0115,Winter Bottoms,Leggings,Women,Beige Ankle Length Cotton Lycra Leggings,Beige,,Ankle Length,Cotton Lycra,XS|S|M|L|XL|XXL,399,2023-10
+P0158,S0013,Dresses,Sundress,Women,Black Floral Rayon Sundress,Black,Floral,,Rayon,XS|S|M|L|XL|XXL,699,2023-10
+P0159,S0086,Summer Tops,Tube Top,Women,Beige Rib Knit Tube Top,Beige,Solid,,Rib Knit,XS|S|M|L|XL|XXL,699,2023-10
+P0160,S0034,Summer Bottoms,A-Line Skirt,Women,Mint Green Pleated Viscose A-Line Skirt,Mint Green,Pleated,,Viscose,XS|S|M|L|XL|XXL,599,2023-10
+P0161,S0158,Winter Knitwear & Tops,Pullover,Unisex,Bottle Green Striped Acrylic Pullover,Bottle Green,Striped,,Acrylic,XS|S|M|L|XL|XXL,999,2023-10
+P0162,S0118,Winter Bottoms,Leggings,Women,Maroon Full Length Fleece-lined Leggings,Maroon,,Full Length,Fleece-lined,XS|S|M|L|XL|XXL,699,2023-10
+P0163,S0114,Winter Bottoms,Joggers,Unisex,Maroon Straight French Terry Joggers,Maroon,,Straight,French Terry,XS|S|M|L|XL|XXL,599,2023-10
+P0164,S0121,Winter Bottoms,Tracksuit,Unisex,Navy Slim Cotton Fleece Tracksuit,Navy,,Slim,Cotton Fleece,XS|S|M|L|XL|XXL,1199,2023-10
+P0165,S0064,Summer Tops,Hawaiian Shirt,Men,Yellow Tropical Rayon Hawaiian Shirt,Yellow,Tropical,,Rayon,XS|S|M|L|XL|XXL,999,2023-10
+P0166,S0188,Winter Outerwear,Trench Coat,Women,Camel Regular Polyester Trench Coat,Camel,,Regular,Polyester,XS|S|M|L|XL|XXL,2799,2023-10
+P0167,S0130,Winter Innerwear & Hosiery,Thermal Set,Unisex,Maroon Heavy Wool Blend Thermal Set,Maroon,Heavy,,Wool Blend,XS|S|M|L|XL|XXL,1099,2023-10
+P0168,S0083,Summer Tops,Tube Top,Women,Beige Floral Cotton Blend Tube Top,Beige,Floral,,Cotton Blend,XS|S|M|L|XL|XXL,399,2023-10
+P0169,S0174,Winter Outerwear,Denim Jacket,Unisex,Light Blue Regular Denim Denim Jacket,Light Blue,,Regular,Denim,XS|S|M|L|XL|XXL,1599,2023-10
+P0170,S0080,Summer Tops,Tank Top,Unisex,Mint Green Floral Cotton Blend Tank Top,Mint Green,Floral,,Cotton Blend,XS|S|M|L|XL|XXL,399,2023-10
+P0171,S0021,Summer Accessories,Cap,Unisex,Navy Trucker Polyester Cap,Navy,Trucker,,Polyester,Free Size,299,2023-10
+P0172,S0075,Summer Tops,T-Shirt,Unisex,Navy Floral Cotton Blend T-Shirt,Navy,Floral,,Cotton Blend,XS|S|M|L|XL|XXL,499,2023-10
+P0173,S0141,Winter Knitwear & Tops,Heavy Knit Sweater,Men,Camel Fair Isle Wool Heavy Knit Sweater,Camel,Fair Isle,,Wool,XS|S|M|L|XL|XXL,1899,2023-10
+P0174,S0162,Winter Knitwear & Tops,Sweatshirt,Unisex,Bottle Green Striped Fleece Sweatshirt,Bottle Green,Striped,,Fleece,XS|S|M|L|XL|XXL,999,2023-10
+P0175,S0161,Winter Knitwear & Tops,Sweatshirt,Unisex,Camel French Terry Sweatshirt,Camel,Solid,,French Terry,XS|S|M|L|XL|XXL,1099,2025-07
+P0176,S0117,Winter Bottoms,Leggings,Women,Grey Full Length Cotton Lycra Leggings,Grey,,Full Length,Cotton Lycra,XS|S|M|L|XL|XXL,499,2023-10
+P0177,S0031,Summer Accessories,Sunglasses,Unisex,Silver Wayfarer Polycarbonate Sunglasses,Silver,Wayfarer,,Polycarbonate,Free Size,1499,2023-10
+P0178,S0043,Summer Bottoms,Denim Shorts,Unisex,Dark Blue Relaxed Denim Denim Shorts,Dark Blue,,Relaxed,Denim,28|30|32|34|36|38,799,2025-03
+P0179,S0022,Summer Accessories,Sandals,Unisex,Navy Flip-Flop Leather Sandals,Navy,Flip-Flop,,Leather,5|6|7|8|9|10|11,1099,2025-02
+P0180,S0019,Summer Accessories,Cap,Unisex,Black Snapback Cotton Cap,Black,Snapback,,Cotton,Free Size,499,2023-10
+P0181,S0174,Winter Outerwear,Denim Jacket,Unisex,Dark Blue Regular Denim Denim Jacket,Dark Blue,,Regular,Denim,XS|S|M|L|XL|XXL,1899,2025-04
+P0182,S0126,Winter Innerwear & Hosiery,Stockings,Women,Skin 80D Nylon Stockings,Skin,80D,,Nylon,XS|S|M|L|XL|XXL,499,2023-10
+P0183,S0045,Summer Bottoms,Linen Trousers,Unisex,White Regular Linen Blend Linen Trousers,White,,Regular,Linen Blend,28|30|32|34|36|38,799,2023-10
+P0184,S0181,Winter Outerwear,Parka,Unisex,Olive Regular Nylon Parka,Olive,,Regular,Nylon,XS|S|M|L|XL|XXL,3899,2023-10
+P0185,S0041,Summer Bottoms,Cargo Shorts,Men,Navy Slim Cotton Twill Cargo Shorts,Navy,,Slim,Cotton Twill,28|30|32|34|36|38,799,2023-10
+P0186,S0071,Summer Tops,Polo Shirt,Men,Yellow Graphic Cotton Pique Polo Shirt,Yellow,Graphic,,Cotton Pique,XS|S|M|L|XL|XXL,599,2023-10
+P0187,S0109,Winter Bottoms,Joggers,Unisex,Olive Regular Cotton Fleece Joggers,Olive,,Regular,Cotton Fleece,XS|S|M|L|XL|XXL,599,2023-10
+P0188,S0140,Winter Knitwear & Tops,Heavy Knit Sweater,Men,Maroon Cable Knit Wool Blend Heavy Knit Sweater,Maroon,Cable Knit,,Wool Blend,XS|S|M|L|XL|XXL,1199,2023-10
+P0189,S0059,Summer Tops,Graphic Tee,Unisex,Navy Abstract Cotton Graphic Tee,Navy,Abstract,,Cotton,XS|S|M|L|XL|XXL,599,2023-10
+P0190,S0020,Summer Accessories,Cap,Unisex,White Trucker Cotton Cap,White,Trucker,,Cotton,Free Size,299,2023-10
+P0191,S0134,Winter Innerwear & Hosiery,Thermal Top,Unisex,Navy Heavy Wool Blend Thermal Top,Navy,Heavy,,Wool Blend,XS|S|M|L|XL|XXL,399,2026-02
+P0192,S0138,Winter Knitwear & Tops,Flannel Shirt,Men,Green Buffalo Check Cotton Flannel Flannel Shirt,Green,Buffalo Check,,Cotton Flannel,XS|S|M|L|XL|XXL,1299,2024-04
+P0193,S0056,Summer Tops,Crop Top,Women,Yellow Striped Cotton Crop Top,Yellow,Striped,,Cotton,XS|S|M|L|XL|XXL,399,2025-02
+P0194,S0132,Winter Innerwear & Hosiery,Thermal Set,Unisex,Skin Medium Wool Blend Thermal Set,Skin,Medium,,Wool Blend,XS|S|M|L|XL|XXL,1099,2023-10
+P0195,S0134,Winter Innerwear & Hosiery,Thermal Top,Unisex,Black Heavy Wool Blend Thermal Top,Black,Heavy,,Wool Blend,XS|S|M|L|XL|XXL,599,2023-10
+P0196,S0005,Dresses,Maxi Dress,Women,Black Rayon Maxi Dress,Black,Solid,,Rayon,XS|S|M|L|XL|XXL,1199,2023-10
+P0197,S0066,Summer Tops,Henley Shirt,Men,White Cotton Henley Shirt,White,Solid,,Cotton,XS|S|M|L|XL|XXL,699,2023-10
+P0198,S0122,Winter Bottoms,Tracksuit,Unisex,Maroon Straight Cotton Fleece Tracksuit,Maroon,,Straight,Cotton Fleece,XS|S|M|L|XL|XXL,1699,2023-10
+P0199,S0180,Winter Outerwear,Parka,Unisex,Navy Oversized Polyester Parka,Navy,,Oversized,Polyester,XS|S|M|L|XL|XXL,3499,2023-10
+P0200,S0043,Summer Bottoms,Denim Shorts,Unisex,Grey Relaxed Denim Denim Shorts,Grey,,Relaxed,Denim,28|30|32|34|36|38,1199,2026-05
+P0201,S0007,Dresses,Maxi Dress,Women,Mint Green Tie-Dye Georgette Maxi Dress,Mint Green,Tie-Dye,,Georgette,XS|S|M|L|XL|XXL,1099,2023-10
+P0202,S0135,Winter Innerwear & Hosiery,Thermal Top,Unisex,Grey Light Thermal Knit Thermal Top,Grey,Light,,Thermal Knit,XS|S|M|L|XL|XXL,599,2023-10
+P0203,S0185,Winter Outerwear,Puffer Coat,Unisex,Maroon Regular Polyester Quilted Puffer Coat,Maroon,,Regular,Polyester Quilted,XS|S|M|L|XL|XXL,2199,2023-10
+P0204,S0107,Winter Bottoms,Jeggings,Women,Light Blue High-Rise Skinny Stretch Denim Jeggings,Light Blue,,High-Rise Skinny,Stretch Denim,XS|S|M|L|XL|XXL,699,2023-10
+P0205,S0150,Winter Knitwear & Tops,Long Cardigan,Women,Olive Cable Knit Wool Blend Long Cardigan,Olive,Cable Knit,,Wool Blend,XS|S|M|L|XL|XXL,1499,2023-10
+P0206,S0070,Summer Tops,Men Kurta,Men,Beige Self Design Linen Men Kurta,Beige,Self Design,,Linen,XS|S|M|L|XL|XXL,1099,2023-10
+P0207,S0145,Winter Knitwear & Tops,Hoodie,Unisex,Grey Melange Fleece Hoodie,Grey Melange,Solid,,Fleece,XS|S|M|L|XL|XXL,1499,2024-05
+P0208,S0104,Winter Bottoms,Jeans,Unisex,Mid Blue Skinny Stretch Denim Jeans,Mid Blue,,Skinny,Stretch Denim,28|30|32|34|36|38,899,2026-04
+P0209,S0105,Winter Bottoms,Jeans,Unisex,Black Slim Stretch Denim Jeans,Black,,Slim,Stretch Denim,28|30|32|34|36|38,1699,2023-10
+P0210,S0059,Summer Tops,Graphic Tee,Unisex,Coral Abstract Cotton Graphic Tee,Coral,Abstract,,Cotton,XS|S|M|L|XL|XXL,599,2023-10
+P0211,S0093,Swimwear,Rash Guard,Unisex,Turquoise Colour-block Polyester Spandex Rash Guard,Turquoise,Colour-block,,Polyester Spandex,XS|S|M|L|XL|XXL,1099,2023-10
+P0212,S0035,Summer Bottoms,A-Line Skirt,Women,Beige Polka Dot Cotton A-Line Skirt,Beige,Polka Dot,,Cotton,XS|S|M|L|XL|XXL,499,2023-10
+P0213,S0026,Summer Accessories,Sandals,Unisex,White Sports Synthetic Sandals,White,Sports,,Synthetic,5|6|7|8|9|10|11,1199,2023-10
+P0214,S0077,Summer Tops,T-Shirt,Unisex,Yellow Cotton Blend T-Shirt,Yellow,Solid,,Cotton Blend,XS|S|M|L|XL|XXL,299,2026-02
+P0215,S0137,Winter Innerwear & Hosiery,Thermal Top,Unisex,Maroon Medium Thermal Knit Thermal Top,Maroon,Medium,,Thermal Knit,XS|S|M|L|XL|XXL,499,2023-10
+P0216,S0096,Swimwear,Swimsuit,Women,White Colour-block Nylon Spandex Swimsuit,White,Colour-block,,Nylon Spandex,XS|S|M|L|XL|XXL,1699,2026-04
+P0217,S0047,Summer Bottoms,Linen Trousers,Unisex,Light Blue Relaxed Linen Blend Linen Trousers,Light Blue,,Relaxed,Linen Blend,28|30|32|34|36|38,899,2023-10
+P0218,S0167,Winter Knitwear & Tops,Turtleneck,Unisex,Bottle Green Acrylic Turtleneck,Bottle Green,Solid,,Acrylic,XS|S|M|L|XL|XXL,1099,2023-10
+P0219,S0009,Dresses,Romper,Women,Yellow Polka Dot Cotton Romper,Yellow,Polka Dot,,Cotton,XS|S|M|L|XL|XXL,999,2023-10
+P0220,S0106,Winter Bottoms,Jeans,Unisex,Mid Blue Straight Stretch Denim Jeans,Mid Blue,,Straight,Stretch Denim,28|30|32|34|36|38,1499,2023-10
+P0221,S0069,Summer Tops,Men Kurta,Men,Sky Blue Self Design Cotton Men Kurta,Sky Blue,Self Design,,Cotton,XS|S|M|L|XL|XXL,699,2026-04
+P0222,S0175,Winter Outerwear,Denim Jacket,Unisex,Black Slim Denim Denim Jacket,Black,,Slim,Denim,XS|S|M|L|XL|XXL,2099,2023-10
+P0223,S0071,Summer Tops,Polo Shirt,Men,Beige Graphic Cotton Pique Polo Shirt,Beige,Graphic,,Cotton Pique,XS|S|M|L|XL|XXL,799,2025-10
+P0224,S0148,Winter Knitwear & Tops,Knit Dress,Women,Camel Rib Knit Knit Dress,Camel,Solid,,Rib Knit,XS|S|M|L|XL|XXL,1299,2023-10
+P0225,S0117,Winter Bottoms,Leggings,Women,Beige Full Length Cotton Lycra Leggings,Beige,,Full Length,Cotton Lycra,XS|S|M|L|XL|XXL,399,2023-10
+P0226,S0178,Winter Outerwear,Leather Jacket,Unisex,Black Regular Genuine Leather Leather Jacket,Black,,Regular,Genuine Leather,XS|S|M|L|XL|XXL,2899,2023-10
+P0227,S0095,Swimwear,Rash Guard,Unisex,White Tropical Polyester Spandex Rash Guard,White,Tropical,,Polyester Spandex,XS|S|M|L|XL|XXL,999,2023-10
+P0228,S0014,Dresses,Sundress,Women,Black Polka Dot Rayon Sundress,Black,Polka Dot,,Rayon,XS|S|M|L|XL|XXL,1099,2023-10
+P0229,S0012,Dresses,Sundress,Women,Sky Blue Floral Cotton Sundress,Sky Blue,Floral,,Cotton,XS|S|M|L|XL|XXL,899,2023-10
+P0230,S0017,Summer Accessories,Cap,Unisex,Black Bucket Hat Cotton Cap,Black,Bucket Hat,,Cotton,Free Size,499,2024-07
+P0231,S0050,Summer Bottoms,Mini Skirt,Women,Beige Checked Denim Mini Skirt,Beige,Checked,,Denim,XS|S|M|L|XL|XXL,499,2023-10
+P0232,S0006,Dresses,Maxi Dress,Women,Navy Striped Georgette Maxi Dress,Navy,Striped,,Georgette,XS|S|M|L|XL|XXL,1699,2023-10
+P0233,S0067,Summer Tops,Henley Shirt,Men,Mint Green Tropical Cotton Henley Shirt,Mint Green,Tropical,,Cotton,XS|S|M|L|XL|XXL,499,2023-10
+P0234,S0068,Summer Tops,Men Kurta,Men,Sky Blue Block Print Linen Men Kurta,Sky Blue,Block Print,,Linen,XS|S|M|L|XL|XXL,799,2023-10
+P0235,S0051,Summer Bottoms,Mini Skirt,Women,Denim Blue Pleated Denim Mini Skirt,Denim Blue,Pleated,,Denim,XS|S|M|L|XL|XXL,799,2025-11
+P0236,S0013,Dresses,Sundress,Women,Yellow Floral Rayon Sundress,Yellow,Floral,,Rayon,XS|S|M|L|XL|XXL,799,2023-10
+P0237,S0023,Summer Accessories,Sandals,Unisex,Tan Flip-Flop Synthetic Sandals,Tan,Flip-Flop,,Synthetic,5|6|7|8|9|10|11,699,2023-10
+P0238,S0053,Summer Tops,Camisole,Women,Yellow Viscose Camisole,Yellow,Solid,,Viscose,XS|S|M|L|XL|XXL,299,2023-10
+P0239,S0155,Winter Knitwear & Tops,Pullover,Unisex,Black Cable Knit Acrylic Pullover,Black,Cable Knit,,Acrylic,XS|S|M|L|XL|XXL,999,2023-10
+P0240,S0038,Summer Bottoms,A-Line Skirt,Women,White Viscose A-Line Skirt,White,Solid,,Viscose,XS|S|M|L|XL|XXL,799,2023-10
+P0241,S0184,Winter Outerwear,Puffer Coat,Unisex,Beige Oversized Polyester Quilted Puffer Coat,Beige,,Oversized,Polyester Quilted,XS|S|M|L|XL|XXL,2099,2025-04
+P0242,S0030,Summer Accessories,Sunglasses,Unisex,Transparent Wayfarer Metal Sunglasses,Transparent,Wayfarer,,Metal,Free Size,399,2023-10
+P0243,S0186,Winter Outerwear,Puffer Coat,Unisex,Black Slim Polyester Quilted Puffer Coat,Black,,Slim,Polyester Quilted,XS|S|M|L|XL|XXL,3099,2023-10
+P0244,S0128,Winter Innerwear & Hosiery,Thermal Bottom,Unisex,Grey Heavy Thermal Knit Thermal Bottom,Grey,Heavy,,Thermal Knit,XS|S|M|L|XL|XXL,499,2023-10
+P0245,S0176,Winter Outerwear,Fleece Jacket,Unisex,Olive Regular Polar Fleece Fleece Jacket,Olive,,Regular,Polar Fleece,XS|S|M|L|XL|XXL,1099,2025-09
+P0246,S0048,Summer Bottoms,Linen Trousers,Unisex,Khaki Slim Linen Linen Trousers,Khaki,,Slim,Linen,28|30|32|34|36|38,1099,2023-10
+P0247,S0125,Winter Innerwear & Hosiery,Stockings,Women,Nude 120D Wool Blend Stockings,Nude,120D,,Wool Blend,XS|S|M|L|XL|XXL,199,2023-10
+P0248,S0036,Summer Bottoms,A-Line Skirt,Women,White Polka Dot Viscose A-Line Skirt,White,Polka Dot,,Viscose,XS|S|M|L|XL|XXL,599,2023-10
+P0249,S0090,Swimwear,Board Shorts,Men,White Colour-block Polyester Board Shorts,White,Colour-block,,Polyester,XS|S|M|L|XL|XXL,599,2026-02
+P0250,S0045,Summer Bottoms,Linen Trousers,Unisex,Olive Regular Linen Blend Linen Trousers,Olive,,Regular,Linen Blend,28|30|32|34|36|38,799,2023-10
+P0251,S0181,Winter Outerwear,Parka,Unisex,Black Regular Nylon Parka,Black,,Regular,Nylon,XS|S|M|L|XL|XXL,2099,2023-10
+P0252,S0167,Winter Knitwear & Tops,Turtleneck,Unisex,Grey Melange Acrylic Turtleneck,Grey Melange,Solid,,Acrylic,XS|S|M|L|XL|XXL,899,2023-10
+P0253,S0182,Winter Outerwear,Parka,Unisex,Olive Slim Nylon Parka,Olive,,Slim,Nylon,XS|S|M|L|XL|XXL,2599,2023-10
+P0254,S0151,Winter Knitwear & Tops,Long Cardigan,Women,Charcoal Open Knit Acrylic Long Cardigan,Charcoal,Open Knit,,Acrylic,XS|S|M|L|XL|XXL,1899,2023-10
+P0255,S0058,Summer Tops,Crop Top,Women,Navy Tropical Rib Knit Crop Top,Navy,Tropical,,Rib Knit,XS|S|M|L|XL|XXL,699,2025-02
+P0256,S0110,Winter Bottoms,Joggers,Unisex,Grey Relaxed French Terry Joggers,Grey,,Relaxed,French Terry,XS|S|M|L|XL|XXL,899,2023-10
+P0257,S0156,Winter Knitwear & Tops,Pullover,Unisex,Black Cable Knit Wool Blend Pullover,Black,Cable Knit,,Wool Blend,XS|S|M|L|XL|XXL,999,2025-04
+P0258,S0149,Winter Knitwear & Tops,Knit Dress,Women,Navy Striped Rib Knit Knit Dress,Navy,Striped,,Rib Knit,XS|S|M|L|XL|XXL,899,2023-10
+P0259,S0049,Summer Bottoms,Linen Trousers,Unisex,Khaki Slim Linen Blend Linen Trousers,Khaki,,Slim,Linen Blend,28|30|32|34|36|38,999,2026-01
+P0260,S0042,Summer Bottoms,Denim Shorts,Unisex,Grey Regular Denim Denim Shorts,Grey,,Regular,Denim,28|30|32|34|36|38,1099,2023-10
+P0261,S0129,Winter Innerwear & Hosiery,Thermal Bottom,Unisex,Grey Medium Thermal Knit Thermal Bottom,Grey,Medium,,Thermal Knit,XS|S|M|L|XL|XXL,599,2026-03
+P0262,S0173,Winter Outerwear,Denim Jacket,Unisex,Grey Oversized Denim Denim Jacket,Grey,,Oversized,Denim,XS|S|M|L|XL|XXL,1699,2023-10
+P0263,S0065,Summer Tops,Henley Shirt,Men,Coral Floral Waffle Knit Henley Shirt,Coral,Floral,,Waffle Knit,XS|S|M|L|XL|XXL,599,2023-10
+P0264,S0147,Winter Knitwear & Tops,Knit Dress,Women,Navy Rib Knit Wool Blend Knit Dress,Navy,Rib Knit,,Wool Blend,XS|S|M|L|XL|XXL,1299,2023-10
+P0265,S0102,Winter Bottoms,Jeans,Unisex,Mid Blue Regular Denim Jeans,Mid Blue,,Regular,Denim,28|30|32|34|36|38,999,2024-11
+P0266,S0188,Winter Outerwear,Trench Coat,Women,Black Regular Polyester Trench Coat,Black,,Regular,Polyester,XS|S|M|L|XL|XXL,1999,2023-10
+P0267,S0156,Winter Knitwear & Tops,Pullover,Unisex,Maroon Cable Knit Wool Blend Pullover,Maroon,Cable Knit,,Wool Blend,XS|S|M|L|XL|XXL,1499,2023-10
+P0268,S0026,Summer Accessories,Sandals,Unisex,Brown Sports Synthetic Sandals,Brown,Sports,,Synthetic,5|6|7|8|9|10|11,399,2023-10
+P0269,S0167,Winter Knitwear & Tops,Turtleneck,Unisex,Charcoal Acrylic Turtleneck,Charcoal,Solid,,Acrylic,XS|S|M|L|XL|XXL,1099,2023-10
+P0270,S0015,Dresses,Sundress,Women,Coral Tie-Dye Cotton Sundress,Coral,Tie-Dye,,Cotton,XS|S|M|L|XL|XXL,699,2026-05
+P0271,S0015,Dresses,Sundress,Women,Beige Tie-Dye Cotton Sundress,Beige,Tie-Dye,,Cotton,XS|S|M|L|XL|XXL,599,2023-10
+P0272,S0117,Winter Bottoms,Leggings,Women,Maroon Full Length Cotton Lycra Leggings,Maroon,,Full Length,Cotton Lycra,XS|S|M|L|XL|XXL,499,2023-10
+P0273,S0024,Summer Accessories,Sandals,Unisex,Navy Slide Synthetic Sandals,Navy,Slide,,Synthetic,5|6|7|8|9|10|11,1499,2023-10
+P0274,S0173,Winter Outerwear,Denim Jacket,Unisex,Black Oversized Denim Denim Jacket,Black,,Oversized,Denim,XS|S|M|L|XL|XXL,2099,2023-10
+P0275,S0062,Summer Tops,Graphic Tee,Unisex,Mint Green Typography Cotton Graphic Tee,Mint Green,Typography,,Cotton,XS|S|M|L|XL|XXL,799,2024-10
+P0276,S0153,Winter Knitwear & Tops,Long Cardigan,Women,Navy Acrylic Long Cardigan,Navy,Solid,,Acrylic,XS|S|M|L|XL|XXL,1399,2023-10
+P0277,S0050,Summer Bottoms,Mini Skirt,Women,Denim Blue Checked Denim Mini Skirt,Denim Blue,Checked,,Denim,XS|S|M|L|XL|XXL,499,2023-10
+P0278,S0092,Swimwear,Board Shorts,Men,Black Tropical Polyester Board Shorts,Black,Tropical,,Polyester,XS|S|M|L|XL|XXL,1099,2023-10
+P0279,S0179,Winter Outerwear,Leather Jacket,Unisex,Brown Slim Faux Leather Leather Jacket,Brown,,Slim,Faux Leather,XS|S|M|L|XL|XXL,3099,2023-10
+P0280,S0099,Swimwear,Swimsuit,Women,Turquoise Striped Polyester Swimsuit,Turquoise,Striped,,Polyester,XS|S|M|L|XL|XXL,1099,2023-10

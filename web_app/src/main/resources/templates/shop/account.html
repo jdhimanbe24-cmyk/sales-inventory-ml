@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Account')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <h1 th:text="${customer.full_name}">Account</h1>
+    <p class="muted" th:text="'Customer id ' + ${customer.customer_id}">id</p>
+    <div class="panels">
+        <div class="panel">
+            <h3>Wallet</h3>
+            <div class="kpi" style="border:0;padding:0">
+                <div class="value" th:text="'₹' + ${#numbers.formatDecimal(customer.wallet_balance, 1, 'COMMA', 2, 'POINT')}">0</div>
+            </div>
+            <form th:action="@{/account/topup}" method="post" class="row" style="margin-top:12px">
+                <div><label for="amount">Add money (₹)</label>
+                    <input id="amount" type="number" name="amount" value="2000" min="100" max="50000" step="100"></div>
+                <button class="btn" type="submit">Add</button>
+            </form>
+            <p class="muted">Simulated top-up for the project demo; no real payment.</p>
+        </div>
+        <div class="panel">
+            <h3>Your style profile</h3>
+            <p class="muted" th:if="${profile == null}">Shop, like and add to cart to build your profile.</p>
+            <dl class="attrs" th:if="${profile != null}">
+                <dt>Favourite</dt><dd th:text="${profile.favourite_category} ?: '-'">-</dd>
+                <dt>Usual spend</dt><dd th:text="${profile.avg_spend != null} ? '₹' + ${#numbers.formatInteger(profile.avg_spend, 1, 'COMMA')} + ' per item' : '-'">-</dd>
+                <dt>Tops size</dt><dd th:text="${profile.usual_size_letter} ?: '-'">-</dd>
+                <dt>Waist size</dt><dd th:text="${profile.usual_size_waist} ?: '-'">-</dd>
+                <dt>Shoe size</dt><dd th:text="${profile.usual_size_shoe != null} ? 'UK ' + ${profile.usual_size_shoe} : '-'">-</dd>
+            </dl>
+            <p class="muted">Used to suggest your size and pick recommendations.</p>
+        </div>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

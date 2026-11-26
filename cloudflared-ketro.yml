@@ -1,0 +1,11 @@
+# Cloudflare Tunnel settings for ketro.in (separate from any other tunnel, e.g. job-prep).
+# Used by start_ketro.bat:  cloudflared tunnel --config cloudflared-ketro.yml run
+tunnel: 1e34cd65-2f37-4fb7-a4b3-186e44dc7bef
+credentials-file: C:\Users\hp\.cloudflared\1e34cd65-2f37-4fb7-a4b3-186e44dc7bef.json
+
+ingress:
+  - hostname: ketro.in
+    service: http://localhost:8080
+  - hostname: www.ketro.in
+    service: http://localhost:8080
+  - service: http_status:404

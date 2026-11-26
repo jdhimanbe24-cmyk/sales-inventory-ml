@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Home')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <section class="hero">
+        <h1 th:if="${me != null}" th:text="'Hi ' + ${me.displayName} + ', picked for you'">Hi</h1>
+        <h1 th:unless="${me != null}">Clothing for every season</h1>
+        <p th:if="${personal}">Recommendations based on what you liked, added to cart and bought, and what is in season now.</p>
+        <p th:unless="${personal}">Popular right now. Log in or sign up to get recommendations picked for you.</p>
+    </section>
+
+    <div class="section-head">
+        <h2 th:text="${personal} ? 'Recommended for you' : 'Trending now'">Recommended</h2>
+        <div class="chips" th:if="${me == null}">
+            <a class="chip" th:classappend="${gender == 'Women'} ? 'on'" th:href="@{/(gender='Women')}">Women</a>
+            <a class="chip" th:classappend="${gender == 'Men'} ? 'on'" th:href="@{/(gender='Men')}">Men</a>
+        </div>
+    </div>
+    <div class="grid">
+        <th:block th:each="p : ${recs}"><a th:replace="~{fragments :: card(${p})}"></a></th:block>
+    </div>
+    <p class="muted" th:if="${#lists.isEmpty(recs)}">No recommendations yet - run the ML pipeline and refresh ML results.</p>
+
+    <h2>Shop by category</h2>
+    <div class="chips">
+        <a class="chip" th:each="c : ${menuCategories}" th:href="@{/shop(category=${c})}" th:text="${c}">Category</a>
+    </div>
+
+    <h2>New arrivals</h2>
+    <div class="grid">
+        <th:block th:each="p : ${newArrivals}"><a th:replace="~{fragments :: card(${p})}"></a></th:block>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

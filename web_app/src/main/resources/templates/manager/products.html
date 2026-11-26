@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Products and forecasts')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <div class="section-head">
+        <h1>Products &amp; forecasts</h1>
+        <a class="btn" th:href="@{/manager/products/new}">+ Add product</a>
+    </div>
+    <p class="muted">Next-month forecast per product. "Order" = forecast + safety stock - stock now (most urgent first).</p>
+    <form class="row" th:action="@{/manager/products}" method="get" style="margin:14px 0">
+        <input type="search" name="q" th:value="${q}" placeholder="Name or id" aria-label="Search products">
+        <select name="category" aria-label="Category">
+            <option value="">All categories</option>
+            <option th:each="c : ${menuCategories}" th:value="${c}" th:text="${c}" th:selected="${c == category}">Cat</option>
+        </select>
+        <select name="filter" aria-label="Show">
+            <option value="">All products</option>
+            <option value="order" th:selected="${filter == 'order'}">Need ordering</option>
+            <option value="rising" th:selected="${filter == 'rising'}">Demand rising</option>
+            <option value="new" th:selected="${filter == 'new'}">New (no forecast yet)</option>
+        </select>
+        <button class="btn btn-ghost" type="submit">Show</button>
+    </form>
+    <p class="muted" th:text="${#lists.size(rows)} + ' products'">0</p>
+    <table class="data">
+        <tr><th>Product</th><th>Category</th><th class="num">Price</th><th class="num">Stock</th>
+            <th class="num">Sold this month</th><th class="num">Forecast</th><th class="num">Order now</th><th>Status</th></tr>
+        <tr th:each="r : ${rows}">
+            <td><img class="thumb" th:src="@{/img/product/{id}.jpg(id=${r.product_id})}" alt="">
+                <a th:href="@{/manager/products/{id}(id=${r.product_id})}" th:text="${r.product_name}">Product</a>
+                <span class="muted" th:text="${r.product_id}">P0001</span>
+                <span class="tag normal" th:unless="${r.active}">hidden</span></td>
+            <td th:text="${r.category}">Cat</td>
+            <td class="num"><span th:text="'₹' + ${#numbers.formatInteger(r.sale_price, 1, 'COMMA')}">0</span>
+                <span class="muted" th:if="${r.discount_pct > 0}" th:text="'-' + ${#numbers.formatDecimal(r.discount_pct * 100, 1, 0)} + '%'"></span></td>
+            <td class="num" th:text="${r.stock}">0</td>
+            <td class="num" th:text="${r.units_this_month} ?: '-'">0</td>
+            <td class="num" th:text="${r.forecast_units != null} ? ${#numbers.formatDecimal(r.forecast_units, 1, 0)} : '-'">0</td>
+            <td class="num"><b th:text="${r.order_now} ?: '-'">0</b></td>
+            <td>
+                <span class="tag new" th:if="${r.alert == null}">New - no forecast yet</span>
+                <span class="tag rising" th:if="${r.alert != null and #strings.startsWith(r.alert, 'Demand rising')}">Demand rising</span>
+                <span class="tag normal" th:if="${r.alert == 'Normal reorder'}">Normal</span>
+                <span class="tag enough" th:if="${r.alert == 'Enough stock'}">Enough stock</span>
+            </td>
+        </tr>
+    </table>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

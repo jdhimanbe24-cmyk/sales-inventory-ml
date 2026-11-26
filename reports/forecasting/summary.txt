@@ -1,0 +1,54 @@
+FORECASTING RESULTS
+
+Target: units sold next month, per product. Test = 2025-10 .. 2026-09 (3,236 product-months the models never saw).
+Booster: XGBoost
+
+Overall test error (lower is better; R2 higher is better; bias + = over-forecast):
+  model                                MAE    RMSE    WAPE    bias     R2
+  Linear Regression (Ridge)           9.35   13.88   19.8%   +0.8%  0.891
+  Random Forest                       9.72   15.83   20.6%   -3.9%  0.858
+  XGBoost                             9.74   15.28   20.6%   -1.8%  0.868
+  Shared Linear                       8.95   13.46   18.9%   +1.0%  0.897
+  Shared Random Forest                9.21   14.52   19.5%   -2.5%  0.881
+  Shared XGBoost                      8.85   13.67   18.7%   -0.5%  0.894
+  Blend (weighted)                    8.69   13.55   18.4%   -1.2%  0.896
+  Baseline: 3-month avg x season     16.18   25.00   34.2%   -3.6%  0.646
+  Baseline: same as this month       22.33   35.60   47.2%   -1.9%  0.283
+
+  Blend error is 46% lower than the best simple baseline.
+
+Test WAPE per category:
+  category                      linear  forest   boost  shared*   blend  baseline
+  Dresses                        20.9%   20.7%   21.3%    18.2%   18.4%     32.0%
+  Summer Accessories             16.3%   18.7%   19.0%    16.9%   16.6%     29.9%
+  Summer Bottoms                 18.7%   20.1%   20.7%    18.7%   18.4%     29.8%
+  Summer Tops                    19.1%   19.9%   19.7%    18.2%   18.1%     30.6%
+  Swimwear                       24.2%   23.6%   24.7%    23.5%   22.4%     39.1%
+  Winter Bottoms                 18.7%   20.4%   20.5%    18.0%   18.0%     30.0%
+  Winter Innerwear & Hosiery     24.2%   21.8%   20.0%    18.6%   19.1%     49.7%
+  Winter Knitwear & Tops         18.9%   20.7%   20.9%    18.4%   18.6%     34.0%
+  Winter Outerwear               22.7%   22.4%   22.7%    19.9%   19.3%     43.2%
+  (* best of the three shared models)
+
+Average blend weights (all categories):
+  Linear Regression (Ridge) 0.15, Random Forest 0.18, XGBoost 0.17, Shared Linear 0.15, Shared Random Forest 0.19, Shared XGBoost 0.17
+
+Top 5 features per category (Random Forest importance):
+  Dresses                      seasonal_forecast, seasonal_x_price, units_last_year, last_year_x_price, avg_6m
+  SHARED (all categories)      seasonal_forecast, seasonal_x_price, units_last_year, last_year_x_price, cart_adds
+  Summer Accessories           seasonal_forecast, seasonal_x_price, last_year_x_price, units_last_year, avg_6m
+  Summer Bottoms               seasonal_x_price, seasonal_forecast, last_year_x_price, units_last_year, opening_stock
+  Summer Tops                  seasonal_forecast, seasonal_x_price, last_year_x_price, units_last_year, cart_adds
+  Swimwear                     seasonal_forecast, seasonal_x_price, units_last_year, last_year_x_price, cart_adds
+  Winter Bottoms               seasonal_forecast, seasonal_x_price, units_last_year, cart_adds, last_year_x_price
+  Winter Innerwear & Hosiery   seasonal_x_price, units_last_year, seasonal_forecast, last_year_x_price, season_index_next
+  Winter Knitwear & Tops       seasonal_forecast, seasonal_x_price, units_last_year, last_year_x_price, cart_adds
+  Winter Outerwear             seasonal_forecast, seasonal_x_price, units_last_year, likes, last_year_x_price
+
+Next-month forecast (2026-10): 22,651 units across 280 products (this month sold 14,236).
+  Recommended order: 25,599 units (forecast + safety stock - stock on hand;
+  safety stock = 1.65 x expected error, error model a=1.41, b=0.0174).
+  200 products flagged 'Demand rising - order early'.
+  Top 5 forecasts: Black Ankle Length Fleece-lined Leggings (216); Skin Medium Wool Blend Thermal Set (211); Black Light Wool Blend Thermal Top (207); Grey Medium Thermal Knit Thermal Bottom (205); Black Heavy Wool Blend Thermal Top (202)
+
+Done in 28s. Models saved to K:\sales-inventory-ml\models\forecasting\forecaster.joblib

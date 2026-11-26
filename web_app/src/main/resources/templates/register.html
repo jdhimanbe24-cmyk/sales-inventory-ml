@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Sign up')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<main class="page">
+    <form class="formbox" th:action="@{/register}" method="post">
+        <h1>Create your account</h1>
+        <p class="muted">You get a wallet with a starting balance to shop with (no real money).</p>
+        <div class="flash err" th:if="${error}" th:text="${error}"></div>
+        <label for="name">Name</label>
+        <input id="name" name="name" th:value="${name}" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" th:value="${email}" required>
+        <label for="password">Password (at least 6 characters)</label>
+        <input id="password" type="password" name="password" minlength="6" required>
+        <label for="gender">Shop for</label>
+        <select id="gender" name="gender" required>
+            <option value="Women">Women</option>
+            <option value="Men">Men</option>
+        </select>
+        <label for="city">City (optional)</label>
+        <input id="city" name="city" th:value="${city}">
+        <button class="btn" type="submit">Sign up</button>
+    </form>
+</main>
+</body>
+</html>

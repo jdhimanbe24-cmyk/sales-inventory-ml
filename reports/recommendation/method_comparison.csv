@@ -1,0 +1,10 @@
+method,hit_rate,precision,recall,ndcg,coverage,customers
+Random,0.0669,0.0069,0.0365,0.0193,1.0000,14668
+Popular items (by gender),0.2196,0.0242,0.1308,0.0738,0.1714,14668
+Content matching only,0.1961,0.0215,0.1150,0.0641,1.0000,14668
+Item-based CF only,0.2250,0.0252,0.1346,0.0758,1.0000,14668
+Hybrid without CF,0.2444,0.0271,0.1461,0.0835,0.9286,14668
+Hybrid without content,0.2751,0.0312,0.1669,0.0981,0.8929,14668
+Hybrid: CF + content + popularity (tuned),0.2752,0.0311,0.1670,0.0982,0.8857,14668
+Alternative: matrix factorisation (SVD),0.2962,0.0338,0.1813,0.1076,0.5893,14668
+Best possible (knows true tastes),0.3857,0.0463,0.2490,0.1528,0.9536,14668

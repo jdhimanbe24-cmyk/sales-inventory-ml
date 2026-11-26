@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Orders')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<main class="page">
+    <h1>Orders</h1>
+    <p class="muted" th:text="'Owner account balance ₹' + ${#numbers.formatDecimal(totals.store_balance, 1, 'COMMA', 0, 'POINT')} + ' · latest 100 orders'">-</p>
+    <table class="data">
+        <tr><th>Order</th><th>Date</th><th>Customer</th><th class="num">Items</th><th class="num">Total</th></tr>
+        <tr th:each="o : ${orders}">
+            <td th:text="${o.order_id}">O1</td>
+            <td th:text="${#dates.format(o.order_date, 'dd MMM yyyy')}">date</td>
+            <td th:text="${o.customer_id}">C1</td>
+            <td class="num" th:text="${o.items}">1</td>
+            <td class="num" th:text="'₹' + ${#numbers.formatDecimal(o.total_amount, 1, 'COMMA', 0, 'POINT')}">0</td>
+        </tr>
+    </table>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

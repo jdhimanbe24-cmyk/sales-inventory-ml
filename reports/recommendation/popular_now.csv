@@ -1,0 +1,41 @@
+gender,rank,product_id,product_name,popularity
+Men,1,P0066,Beige Tropical Rayon Hawaiian Shirt,1.0
+Men,2,P0089,Black Cotton Pique Polo Shirt,0.94
+Men,3,P0206,Beige Self Design Linen Men Kurta,0.93
+Men,4,P0153,White Striped Cotton Blend T-Shirt,0.86
+Men,5,P0015,White Floral Waffle Knit Henley Shirt,0.85
+Men,6,P0010,Charcoal Wool Heavy Knit Sweater,0.83
+Men,7,P0136,Maroon Self Design Linen Men Kurta,0.76
+Men,8,P0197,White Cotton Henley Shirt,0.76
+Men,9,P0044,Brown Strappy Leather Sandals,0.75
+Men,10,P0110,Sky Blue Typography Cotton Graphic Tee,0.75
+Men,11,P0006,Yellow Cotton Henley Shirt,0.74
+Men,12,P0209,Black Slim Stretch Denim Jeans,0.74
+Men,13,P0165,Yellow Tropical Rayon Hawaiian Shirt,0.73
+Men,14,P0017,Khaki Relaxed Cotton Twill Cargo Shorts,0.69
+Men,15,P0005,Red Checked Cotton Flannel Flannel Shirt,0.68
+Men,16,P0220,Mid Blue Straight Stretch Denim Jeans,0.66
+Men,17,P0180,Black Snapback Cotton Cap,0.65
+Men,18,P0045,Black Regular Corduroy Corduroy Trousers,0.64
+Men,19,P0128,Olive Typography French Terry Sweatshirt,0.63
+Men,20,P0039,Tan Strappy Leather Sandals,0.61
+Women,1,P0088,Black Ankle Length Fleece-lined Leggings,1.0
+Women,2,P0112,Beige Floral Cotton Sundress,0.6108
+Women,3,P0057,White Tie-Dye Rayon Sundress,0.5419
+Women,4,P0082,Navy Floral Rayon Maxi Dress,0.5271
+Women,5,P0158,Black Floral Rayon Sundress,0.5222
+Women,6,P0272,Maroon Full Length Cotton Lycra Leggings,0.4631
+Women,7,P0083,Black Skinny Stretch Denim Jeggings,0.4138
+Women,8,P0255,Navy Tropical Rib Knit Crop Top,0.4089
+Women,9,P0240,White Viscose A-Line Skirt,0.4039
+Women,10,P0141,Black Checked Denim Mini Skirt,0.3842
+Women,11,P0044,Brown Strappy Leather Sandals,0.3793
+Women,12,P0153,White Striped Cotton Blend T-Shirt,0.3744
+Women,13,P0029,Black High-Rise Skinny Stretch Denim Jeggings,0.3547
+Women,14,P0193,Yellow Striped Cotton Crop Top,0.3448
+Women,15,P0214,Yellow Cotton Blend T-Shirt,0.3399
+Women,16,P0110,Sky Blue Typography Cotton Graphic Tee,0.335
+Women,17,P0124,Sky Blue Graphic Rib Knit Crop Top,0.335
+Women,18,P0054,Black Floral Linen Blend Romper,0.33
+Women,19,P0036,Sky Blue Graphic Cotton Graphic Tee,0.33
+Women,20,P0176,Grey Full Length Cotton Lycra Leggings,0.3202

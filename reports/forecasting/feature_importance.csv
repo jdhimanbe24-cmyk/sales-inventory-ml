@@ -1,0 +1,106 @@
+category,rank,feature,importance
+Dresses,1,seasonal_forecast,0.3903
+Dresses,2,seasonal_x_price,0.2183
+Dresses,3,units_last_year,0.0866
+Dresses,4,last_year_x_price,0.0823
+Dresses,5,avg_6m,0.0245
+Dresses,6,cart_adds,0.0208
+Dresses,7,deseason_level,0.0207
+Dresses,8,opening_stock,0.0159
+Dresses,9,cart_adds_avg_3m,0.0136
+Dresses,10,n_ratings,0.0116
+Summer Accessories,1,seasonal_forecast,0.3634
+Summer Accessories,2,seasonal_x_price,0.2455
+Summer Accessories,3,last_year_x_price,0.0898
+Summer Accessories,4,units_last_year,0.0708
+Summer Accessories,5,avg_6m,0.0325
+Summer Accessories,6,deseason_level,0.0296
+Summer Accessories,7,cart_adds,0.0203
+Summer Accessories,8,opening_stock,0.014
+Summer Accessories,9,likes,0.014
+Summer Accessories,10,cart_adds_avg_3m,0.0128
+Summer Bottoms,1,seasonal_x_price,0.3254
+Summer Bottoms,2,seasonal_forecast,0.2354
+Summer Bottoms,3,last_year_x_price,0.1099
+Summer Bottoms,4,units_last_year,0.0656
+Summer Bottoms,5,opening_stock,0.037
+Summer Bottoms,6,likes,0.0307
+Summer Bottoms,7,cart_adds,0.0233
+Summer Bottoms,8,likes_avg_3m,0.013
+Summer Bottoms,9,closing_stock,0.0123
+Summer Bottoms,10,avg_6m,0.0115
+Summer Tops,1,seasonal_forecast,0.3468
+Summer Tops,2,seasonal_x_price,0.2731
+Summer Tops,3,last_year_x_price,0.0926
+Summer Tops,4,units_last_year,0.0551
+Summer Tops,5,cart_adds,0.0461
+Summer Tops,6,likes,0.0265
+Summer Tops,7,opening_stock,0.0162
+Summer Tops,8,cart_adds_avg_3m,0.0143
+Summer Tops,9,units,0.0103
+Summer Tops,10,deseason_level,0.0097
+Swimwear,1,seasonal_forecast,0.4067
+Swimwear,2,seasonal_x_price,0.2738
+Swimwear,3,units_last_year,0.0676
+Swimwear,4,last_year_x_price,0.0634
+Swimwear,5,cart_adds,0.0289
+Swimwear,6,opening_stock,0.0205
+Swimwear,7,likes,0.014
+Swimwear,8,closing_stock,0.0139
+Swimwear,9,season_index_next,0.0127
+Swimwear,10,cart_adds_avg_3m,0.0101
+Winter Bottoms,1,seasonal_forecast,0.4131
+Winter Bottoms,2,seasonal_x_price,0.1721
+Winter Bottoms,3,units_last_year,0.1164
+Winter Bottoms,4,cart_adds,0.0567
+Winter Bottoms,5,last_year_x_price,0.0363
+Winter Bottoms,6,cart_adds_avg_3m,0.0269
+Winter Bottoms,7,next_discount_pct,0.0251
+Winter Bottoms,8,opening_stock,0.0189
+Winter Bottoms,9,likes,0.0174
+Winter Bottoms,10,deseason_level,0.0149
+Winter Innerwear & Hosiery,1,seasonal_x_price,0.2857
+Winter Innerwear & Hosiery,2,units_last_year,0.2676
+Winter Innerwear & Hosiery,3,seasonal_forecast,0.215
+Winter Innerwear & Hosiery,4,last_year_x_price,0.0986
+Winter Innerwear & Hosiery,5,season_index_next,0.0386
+Winter Innerwear & Hosiery,6,likes,0.0278
+Winter Innerwear & Hosiery,7,cart_adds,0.0166
+Winter Innerwear & Hosiery,8,n_ratings,0.0092
+Winter Innerwear & Hosiery,9,deseason_level,0.0059
+Winter Innerwear & Hosiery,10,price_ratio_next,0.0029
+Winter Knitwear & Tops,1,seasonal_forecast,0.3869
+Winter Knitwear & Tops,2,seasonal_x_price,0.2426
+Winter Knitwear & Tops,3,units_last_year,0.1068
+Winter Knitwear & Tops,4,last_year_x_price,0.0769
+Winter Knitwear & Tops,5,cart_adds,0.0332
+Winter Knitwear & Tops,6,likes,0.0282
+Winter Knitwear & Tops,7,next_discount_pct,0.0105
+Winter Knitwear & Tops,8,opening_stock,0.0101
+Winter Knitwear & Tops,9,season_index_next,0.0098
+Winter Knitwear & Tops,10,units,0.006
+Winter Outerwear,1,seasonal_forecast,0.3958
+Winter Outerwear,2,seasonal_x_price,0.2613
+Winter Outerwear,3,units_last_year,0.0999
+Winter Outerwear,4,likes,0.0789
+Winter Outerwear,5,last_year_x_price,0.0489
+Winter Outerwear,6,cart_adds,0.0306
+Winter Outerwear,7,season_index_next,0.0103
+Winter Outerwear,8,opening_stock,0.008
+Winter Outerwear,9,likes_avg_3m,0.0057
+Winter Outerwear,10,n_ratings,0.0051
+SHARED (all categories),1,seasonal_forecast,0.4738
+SHARED (all categories),2,seasonal_x_price,0.1948
+SHARED (all categories),3,units_last_year,0.1048
+SHARED (all categories),4,last_year_x_price,0.0523
+SHARED (all categories),5,cart_adds,0.0384
+SHARED (all categories),6,likes,0.0278
+SHARED (all categories),7,opening_stock,0.0121
+SHARED (all categories),8,next_discount_pct,0.0072
+SHARED (all categories),9,units,0.0062
+SHARED (all categories),10,lag_2,0.0055
+SHARED (all categories),11,closing_stock,0.0055
+SHARED (all categories),12,lag_1,0.0051
+SHARED (all categories),13,cart_adds_avg_3m,0.0048
+SHARED (all categories),14,season_index_next,0.0044
+SHARED (all categories),15,n_ratings,0.0038

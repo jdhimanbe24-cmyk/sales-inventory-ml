@@ -1,0 +1,42 @@
+RECOMMENDATION RESULTS
+
+Test: learn from data before 2026-07-01, recommend 10 products per customer, check against
+what 14,668 customers actually bought in the next 3 months (never used for tuning).
+
+Parameters (chosen on the validation period, Apr-Jun 2026): w_content 0.25, sharpness 4, eps 0.05, w_price 0.5, w_rating 0
+
+  method                                      hit rate  precision   recall    NDCG  coverage
+  Random                                          6.7%       0.7%     3.7%   0.019    100.0%
+  Popular items (by gender)                      22.0%       2.4%    13.1%   0.074     17.1%
+  Content matching only                          19.6%       2.1%    11.5%   0.064    100.0%
+  Item-based CF only                             22.5%       2.5%    13.5%   0.076    100.0%
+  Hybrid without CF                              24.4%       2.7%    14.6%   0.083     92.9%
+  Hybrid without content                         27.5%       3.1%    16.7%   0.098     89.3%
+  Hybrid: CF + content + popularity (tuned)      27.5%       3.1%    16.7%   0.098     88.6%
+  Best possible (knows true tastes)              38.6%       4.6%    24.9%   0.153     95.4%
+  Alternative: matrix factorisation (SVD)        29.6%       3.4%    18.1%   0.108     58.9%
+
+  The hybrid recommends a product the customer goes on to buy for 28% of customers,
+  vs 22% for popular items and 7% for random picks (NDCG 1.33x popular items).
+  Without collaborative filtering NDCG falls from 0.098 to 0.083: CF is the main source of personalisation.
+  Without content matching overall NDCG is 0.098 (almost the same), but on
+  purchases of NEW products (11 launched in the last 4 months, 967 customers)
+  the hit rate is 15.3% with content vs 14.5% without (popular items 9.1%):
+  content matching is what lets new products be recommended before they have history.
+  Tested alternative, not in the project plan: matrix factorisation (SVD) reaches NDCG 0.108
+  (hit rate 30%) but recommends a narrower range (59% of products) - future scope.
+  Best possible (knowing every customer's true tastes): hit rate 39%, NDCG 0.153;
+  the hybrid closes 31% of the gap from popular items to that limit.
+
+By customer history (hit rate @10):
+  segment                customers   hybrid  popular
+  new (no history)             354    25.7%    25.7%
+  1-5 interactions             413    22.3%    17.2%
+  6-20 interactions           1473    21.9%    19.3%
+  21+ interactions           12428    28.4%    22.3%
+  (new customers have no history, so they get the popular-items fallback)
+
+Final model: learnt from all data up to 2026-10-01; 250,000 recommendations for 25,000 customers.
+Reasons shown: 'Similar to' 97%, 'Trending now' 2%, 'Matches your style' 1%
+
+Done in 53s

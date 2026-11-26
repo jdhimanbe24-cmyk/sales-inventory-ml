@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Log in')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<main class="page">
+    <form class="formbox" th:action="@{/login}" method="post">
+        <h1>Log in</h1>
+        <p class="muted">Customers: your email, or your customer id (e.g. C00003) with the demo password.
+            Manager: <b>manager</b>.</p>
+        <div class="flash err" th:if="${error}" th:text="${error}"></div>
+        <input type="hidden" name="next" th:value="${next}">
+        <label for="username">Email, customer id or username</label>
+        <input id="username" name="username" th:value="${username}" required autofocus>
+        <label for="password">Password</label>
+        <input id="password" type="password" name="password" required>
+        <button class="btn" type="submit">Log in</button>
+        <p class="muted" style="text-align:center">New here? <a th:href="@{/register}">Create an account</a></p>
+    </form>
+</main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<body>
+
+<!-- page <head>: title + stylesheet -->
+<head th:fragment="head(title)">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${title} + ' | Ketro'">Ketro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<!-- top navigation; changes for visitor / customer / manager -->
+<header th:fragment="nav" class="topbar">
+    <div class="topbar-inner">
+        <a class="brand" th:href="${me != null and me.manager} ? @{/manager} : @{/}">ketro<span th:if="${me != null and me.manager}" class="brand-tag">manager</span></a>
+        <nav class="mainnav" th:if="${me == null or me.customer}">
+            <a th:href="@{/shop(gender='Men')}">Men</a>
+            <a th:href="@{/shop(gender='Women')}">Women</a>
+            <a th:href="@{/shop}">All products</a>
+        </nav>
+        <nav class="mainnav" th:if="${me != null and me.manager}">
+            <a th:href="@{/manager}">Dashboard</a>
+            <a th:href="@{/manager/products}">Products &amp; forecasts</a>
+            <a th:href="@{/manager/products/new}">Add product</a>
+            <a th:href="@{/manager/orders}">Orders</a>
+            <a th:href="@{/}">View shop</a>
+        </nav>
+        <form class="search" th:if="${me == null or me.customer}" th:action="@{/shop}" method="get">
+            <input type="search" name="q" placeholder="Search jeans, hoodies, kurtas..." aria-label="Search">
+        </form>
+        <div class="usernav">
+            <th:block th:if="${me == null}">
+                <a th:href="@{/login}">Log in</a>
+                <a class="btn btn-small" th:href="@{/register}">Sign up</a>
+            </th:block>
+            <th:block th:if="${me != null and me.customer}">
+                <a th:href="@{/likes}" title="Liked products">&#9825; Likes</a>
+                <a th:href="@{/cart}">Cart <span class="badge" th:if="${cartCount > 0}" th:text="${cartCount}">0</span></a>
+                <a th:href="@{/orders}">Orders</a>
+                <a th:href="@{/account}" th:text="${me.displayName}">Account</a>
+            </th:block>
+            <th:block th:if="${me != null}">
+                <form th:action="@{/logout}" method="post" class="inline"><button class="linkbtn" type="submit">Log out</button></form>
+            </th:block>
+        </div>
+    </div>
+</header>
+
+<!-- success / error messages after an action -->
+<div th:fragment="flash" class="flash-wrap">
+    <div class="flash ok" th:if="${message}" th:text="${message}"></div>
+    <div class="flash err" th:if="${error}" th:text="${error}"></div>
+</div>
+
+<!-- product card used in every product grid; reason is optional (recommendations) -->
+<a th:fragment="card(p)" class="card" th:href="@{/product/{id}(id=${p.product_id})}">
+    <div class="photo">
+        <img th:src="@{/img/product/{id}.jpg(id=${p.product_id})}" th:alt="${p.product_name}" loading="lazy">
+        <span class="swatch-off" th:if="${p.discount_pct > 0}"
+              th:text="${#numbers.formatDecimal(p.discount_pct * 100, 1, 0)} + '% off'">20% off</span>
+    </div>
+    <div class="card-body">
+        <div class="card-name" th:text="${p.product_name}">Product</div>
+        <div class="card-price">
+            <strong th:text="'₹' + ${#numbers.formatInteger(p.sale_price, 1, 'COMMA')}">499</strong>
+            <s th:if="${p.discount_pct > 0}" th:text="'₹' + ${#numbers.formatInteger(p.base_price, 1, 'COMMA')}">599</s>
+        </div>
+        <div class="card-meta">
+            <span th:if="${p.rating != null}" th:text="'★ ' + ${p.rating} + ' (' + ${p.rating_count} + ')'">4.2</span>
+            <span th:unless="${p.rating != null}">New</span>
+        </div>
+        <div class="card-reason" th:if="${p.containsKey('reason') and p.reason != null}" th:text="${p.reason}">Because...</div>
+    </div>
+</a>
+
+<footer th:fragment="footer" class="footer">
+    <div>Ketro &middot; Intelligent Sales &amp; Inventory Management System &middot; ML course project by Jiwan Dhiman &amp; Deepansh Mehta</div>
+    <div class="muted">Prices in INR. Payments are simulated with a store wallet; no real money is used.</div>
+</footer>
+
+</body>
+</html>

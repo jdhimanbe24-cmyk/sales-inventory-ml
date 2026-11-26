@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments :: head('Your orders')}"></head>
+<body>
+<header th:replace="~{fragments :: nav}"></header>
+<div th:replace="~{fragments :: flash}"></div>
+<main class="page">
+    <h1>Your orders</h1>
+    <p th:if="${#lists.isEmpty(orders)}">No orders yet. <a th:href="@{/shop}">Start shopping</a></p>
+    <div class="panel" th:each="o : ${orders}" style="margin-bottom:14px">
+        <div class="section-head">
+            <h3 th:text="'Order ' + ${o.order_id}">Order</h3>
+            <span class="muted" th:text="${#dates.format(o.order_date, 'dd MMM yyyy')} + ' · ₹' + ${#numbers.formatDecimal(o.total_amount, 1, 'COMMA', 0, 'POINT')}">date</span>
+        </div>
+        <table class="data">
+            <tr th:each="i : ${o.items}">
+                <td><img class="thumb" th:src="@{/img/product/{id}.jpg(id=${i.product_id})}" alt="">
+                    <a th:href="@{/product/{id}(id=${i.product_id})}" th:text="${i.product_name}">Product</a></td>
+                <td th:text="'Size ' + ${i.size_label}">M</td>
+                <td th:text="'x' + ${i.quantity}">1</td>
+                <td class="num" th:text="'₹' + ${#numbers.formatInteger(i.price_paid, 1, 'COMMA')}">499</td>
+                <td style="width:250px">
+                    <span class="stars" th:if="${i.my_rating != null}" th:text="${#strings.repeat('★', i.my_rating.intValue())}">★★★</span>
+                    <form th:if="${i.my_rating == null}" th:action="@{/orders/rate}" method="post" class="row" style="gap:6px">
+                        <input type="hidden" name="itemId" th:value="${i.item_id}">
+                        <select name="stars" aria-label="Stars">
+                            <option value="5">5 ★</option><option value="4">4 ★</option><option value="3">3 ★</option>
+                            <option value="2">2 ★</option><option value="1">1 ★</option>
+                        </select>
+                        <button class="btn btn-small" type="submit">Rate</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </div>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

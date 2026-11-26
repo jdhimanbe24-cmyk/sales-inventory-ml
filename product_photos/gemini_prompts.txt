@@ -1,0 +1,1036 @@
+KETRO - GEMINI PROMPTS FOR ALL 280 PRODUCT PHOTOS
+===================================================
+
+HOW TO USE (takes about 20-30 minutes)
+1. Open gemini.google.com (signed in), start a NEW chat.
+2. Copy everything between the two ===== START / ===== END lines below and send it.
+   Gemini makes Sheet 1 (9 products in one picture).
+3. Download the picture (download button on the image).
+4. Type   next   and send. Download again. Repeat until Sheet 32.
+   (Download them in order: the script uses the download order. Or rename them sheet01.png, sheet02.png ...)
+5. Put all downloaded pictures in   K:\sales-inventory-ml\product_photos\sheets\
+6. Run:   cd /d K:\sales-inventory-ml   then   python product_photos\make_photos.py
+   -> cuts them into P0001.jpg ... P0280.jpg, makes ketro_product_photos.zip and preview.html.
+7. Open product_photos\preview.html and check each photo matches its name.
+
+IF GEMINI GOES WRONG
+- It stops making images / forgets the list: start a new chat and use the BACKUP prompt for that
+  sheet number (Part 2 below) - each backup prompt works on its own.
+- One cell is wrong: regenerate that sheet, or make just that product (Part 3) and save it as
+  product_photos\single\P0123.png - singles always win over sheet cuts.
+
+
+===== START (copy from the next line) =====
+You are making the product photos for KETRO, an Indian online clothing store. I need 280 product photos,
+made as 32 grid images ("sheets"). Generate ONE sheet per reply, starting with Sheet 1 now. Each time I write
+"next", generate the following sheet. Do not ask questions, do not explain, just generate the image.
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+GRID RULES:
+- Each sheet is ONE square image split into a 3 x 3 grid of 9 EQUAL square cells with thin white gaps
+  (unless the sheet says otherwise). One product per cell, in the listed order:
+  left-to-right, top-to-bottom (1 2 3 / 4 5 6 / 7 8 9).
+- Keep each product fully inside its own cell with some white space around it. Never merge cells.
+
+SHEET 1 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. White Anime Cotton Graphic Tee (unisex graphic tee) - print is an ORIGINAL cute anime-style face, not any existing character
+  2. Red Striped Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+  3. Grey Medium Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  4. Charcoal Slim Polyester Bomber Jacket (unisex bomber jacket)
+  5. Red Checked Cotton Flannel Flannel Shirt (men's flannel shirt)
+  6. Yellow Cotton Henley Shirt (men's henley shirt)
+  7. Maroon Striped Fleece Hoodie (unisex hoodie)
+  8. Maroon Slim Cotton Fleece Joggers (unisex joggers)
+  9. Black Strappy Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+
+SHEET 2 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Charcoal Wool Heavy Knit Sweater (men's heavy knit sweater)
+  2. Mid Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  3. Mint Green Floral Rayon Sundress (women's sundress)
+  4. Black Straight Polyester Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  5. Navy Relaxed French Terry Joggers (unisex joggers)
+  6. White Floral Waffle Knit Henley Shirt (men's henley shirt)
+  7. Light Blue Skinny Stretch Denim Jeggings (women's jeggings)
+  8. Khaki Relaxed Cotton Twill Cargo Shorts (men's cargo shorts)
+  9. Beige Polka Dot Georgette Maxi Dress (women's maxi dress)
+
+SHEET 3 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Black Striped Polyester Spandex Rash Guard (unisex rash guard)
+  2. White Bucket Hat Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  3. Black Slim Polyester Parka (unisex parka)
+  4. Charcoal Regular Nylon Parka (unisex parka)
+  5. Grey High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  6. Black Light Wool Blend Thermal Top (unisex thermal top)
+  7. Olive Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  8. Sky Blue Floral Georgette Maxi Dress (women's maxi dress)
+  9. Khaki Regular Linen Blend Linen Trousers (unisex linen trousers)
+
+SHEET 4 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Coral Tie-Dye Rayon Sundress (women's sundress)
+  2. Black High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  3. Beige Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  4. White Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  5. White Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  6. White Cotton A-Line Skirt (women's a-line skirt)
+  7. Black Skinny Denim Jeans (unisex jeans)
+  8. Navy Strappy Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  9. Sky Blue Graphic Cotton Graphic Tee (unisex graphic tee) - simple original graphic print, no brand logos
+
+SHEET 5 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Sky Blue Striped Cotton T-Shirt (unisex t-shirt)
+  2. Coral Floral Rayon Hawaiian Shirt (men's hawaiian shirt)
+  3. Tan Strappy Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Charcoal Striped Fleece Sweatshirt (unisex sweatshirt)
+  5. White Polka Dot Cotton Romper (women's romper)
+  6. Tan Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  7. Skin 120D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  8. Brown Strappy Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  9. Black Regular Corduroy Corduroy Trousers (men's corduroy trousers)
+
+SHEET 6 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Beige Regular Nylon Bomber Jacket (unisex bomber jacket)
+  2. Black Striped Rib Knit Knit Dress (women's knit dress)
+  3. White Striped Cotton Pique Polo Shirt (men's polo shirt)
+  4. Grey Heavy Wool Blend Thermal Top (unisex thermal top)
+  5. Navy Regular Linen Blend Linen Trousers (unisex linen trousers)
+  6. Sky Blue Polka Dot Rayon Sundress (women's sundress)
+  7. Yellow Floral Viscose A-Line Skirt (women's a-line skirt)
+  8. Black Tropical Cotton Crop Top (women's crop top)
+  9. Black Floral Linen Blend Romper (women's romper)
+
+SHEET 7 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Black Typography Fleece Sweatshirt (unisex sweatshirt) - print says 'KETRO' in bold letters
+  2. Yellow Floral Rib Knit Tube Top (women's tube top)
+  3. White Tie-Dye Rayon Sundress (women's sundress)
+  4. Tortoise Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  5. Maroon Wool Blend Long Cardigan (women's long cardigan)
+  6. White Striped Cotton Tank Top (unisex tank top)
+  7. Black Aviator Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  8. Navy 80D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  9. Maroon Regular Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+
+SHEET 8 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Maroon Wool Blend Heavy Knit Sweater (men's heavy knit sweater)
+  2. Black Floral Cotton Crop Top (women's crop top)
+  3. Beige Tropical Rayon Hawaiian Shirt (men's hawaiian shirt)
+  4. Olive Open Knit Wool Blend Long Cardigan (women's long cardigan)
+  5. Mint Green Cotton Tank Top (unisex tank top)
+  6. Mint Green Viscose Camisole (women's camisole)
+  7. Dark Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  8. Tan Regular Polar Fleece Fleece Jacket (unisex fleece jacket)
+  9. Olive Slim Linen Blend Linen Trousers (unisex linen trousers)
+
+SHEET 9 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Beige Regular Nylon Parka (unisex parka)
+  2. Navy Bucket Hat Polyester Cap (unisex cap) - a hat/cap, front three-quarter view
+  3. Navy Sports Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Olive Slim Polar Fleece Fleece Jacket (unisex fleece jacket)
+  5. Maroon Straight Cotton Fleece Joggers (unisex joggers)
+  6. Brown Relaxed Polyester Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  7. Beige Graphic Cotton Blend Tube Top (women's tube top) - simple original graphic print, no brand logos
+  8. Coral Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+  9. Grey Slim Stretch Denim Jeans (unisex jeans)
+
+SHEET 10 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Navy Floral Rayon Maxi Dress (women's maxi dress)
+  2. Black Skinny Stretch Denim Jeggings (women's jeggings)
+  3. White Striped Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  4. Black Wool Blend Turtleneck (unisex turtleneck)
+  5. Olive Regular Cotton Twill Cargo Shorts (men's cargo shorts)
+  6. Navy Tropical Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  7. Black Ankle Length Fleece-lined Leggings (women's leggings)
+  8. Black Cotton Pique Polo Shirt (men's polo shirt)
+  9. Grey Melange Rib Knit Acrylic Turtleneck (unisex turtleneck)
+
+SHEET 11 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Sky Blue Striped Cotton Romper (women's romper)
+  2. White Floral Cotton A-Line Skirt (women's a-line skirt)
+  3. Brown Regular Genuine Leather Leather Jacket (unisex leather jacket)
+  4. Tan Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  5. Navy Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  6. Coral Tropical Cotton Pique Polo Shirt (men's polo shirt)
+  7. Beige Belted Cotton Gabardine Trench Coat (women's trench coat)
+  8. Yellow Polka Dot Rayon Maxi Dress (women's maxi dress)
+  9. Grey Slim French Terry Joggers (unisex joggers)
+
+SHEET 12 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Silver Aviator Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  2. Navy Heavy Thermal Knit Thermal Top (unisex thermal top)
+  3. Black Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  4. Bottle Green Cable Knit Wool Blend Long Cardigan (women's long cardigan)
+  5. Navy Striped Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+  6. Maroon Acrylic Pullover (unisex pullover)
+  7. Red Striped Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+  8. Grey Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  9. Black Relaxed Linen Linen Trousers (unisex linen trousers)
+
+SHEET 13 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Red Polyester Board Shorts (men's board shorts)
+  2. Sky Blue Typography Cotton Graphic Tee (unisex graphic tee) - print says 'KETRO' in bold letters
+  3. Coral Striped Polyester Spandex Rash Guard (unisex rash guard)
+  4. Beige Floral Cotton Sundress (women's sundress)
+  5. Turquoise Striped Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  6. Olive Striped French Terry Sweatshirt (unisex sweatshirt)
+  7. Charcoal Rib Knit Acrylic Turtleneck (unisex turtleneck)
+  8. Yellow Polka Dot Georgette Maxi Dress (women's maxi dress)
+  9. Charcoal Open Knit Wool Blend Long Cardigan (women's long cardigan)
+
+SHEET 14 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Tan Regular Polyester Bomber Jacket (unisex bomber jacket)
+  2. Grey Melange Wool Blend Long Cardigan (women's long cardigan)
+  3. Maroon Medium Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+  4. Black Tropical Polyester Spandex Rash Guard (unisex rash guard)
+  5. Light Blue Regular Linen Linen Trousers (unisex linen trousers)
+  6. Navy Medium Thermal Knit Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  7. Sky Blue Graphic Rib Knit Crop Top (women's crop top) - simple original graphic print, no brand logos
+  8. Maroon Slim Polyester Bomber Jacket (unisex bomber jacket)
+  9. Brown Straight Polyester Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+
+SHEET 15 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Charcoal Slim Polar Fleece Fleece Jacket (unisex fleece jacket)
+  2. Olive Typography French Terry Sweatshirt (unisex sweatshirt) - print says 'KETRO' in bold letters
+  3. Black Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  4. Charcoal Rib Knit Wool Blend Knit Dress (women's knit dress)
+  5. Black Graphic Fleece Sweatshirt (unisex sweatshirt) - simple original graphic print, no brand logos
+  6. Light Blue Slim Linen Blend Linen Trousers (unisex linen trousers)
+  7. Olive Fleece Sweatshirt (unisex sweatshirt)
+  8. Mint Green Cotton Romper (women's romper)
+  9. Grey Melange Striped Fleece Sweatshirt (unisex sweatshirt)
+
+SHEET 16 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Maroon Self Design Linen Men Kurta (men's men kurta)
+  2. White Tropical Cotton Crop Top (women's crop top)
+  3. Beige Graphic Cotton Camisole (women's camisole) - simple original graphic print, no brand logos
+  4. Dark Blue Oversized Denim Denim Jacket (unisex denim jacket)
+  5. Navy Oversized Nylon Bomber Jacket (unisex bomber jacket)
+  6. Black Checked Denim Mini Skirt (women's mini skirt)
+  7. Yellow Rayon Maxi Dress (women's maxi dress)
+  8. Brown Checked Cotton Flannel Flannel Shirt (men's flannel shirt)
+  9. Navy Relaxed Corduroy Corduroy Trousers (men's corduroy trousers)
+
+SHEET 17 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Coral Graphic Cotton Blend T-Shirt (unisex t-shirt) - simple original graphic print, no brand logos
+  2. Black 120D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  3. Black Graphic Fleece Hoodie (unisex hoodie) - simple original graphic print, no brand logos
+  4. Brown Flip-Flop Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  5. Coral Striped Cotton Tank Top (unisex tank top)
+  6. Charcoal Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  7. Tan Strappy Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  8. Navy Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  9. White Striped Cotton Blend T-Shirt (unisex t-shirt)
+
+SHEET 18 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Skin 80D Wool Blend Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  2. Red Tropical Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  3. Brown Regular Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  4. Beige Ankle Length Cotton Lycra Leggings (women's leggings)
+  5. Black Floral Rayon Sundress (women's sundress)
+  6. Beige Rib Knit Tube Top (women's tube top)
+  7. Mint Green Pleated Viscose A-Line Skirt (women's a-line skirt)
+  8. Bottle Green Striped Acrylic Pullover (unisex pullover)
+  9. Maroon Full Length Fleece-lined Leggings (women's leggings)
+
+SHEET 19 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Maroon Straight French Terry Joggers (unisex joggers)
+  2. Navy Slim Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  3. Yellow Tropical Rayon Hawaiian Shirt (men's hawaiian shirt)
+  4. Camel Regular Polyester Trench Coat (women's trench coat)
+  5. Maroon Heavy Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  6. Beige Floral Cotton Blend Tube Top (women's tube top)
+  7. Light Blue Regular Denim Denim Jacket (unisex denim jacket)
+  8. Mint Green Floral Cotton Blend Tank Top (unisex tank top)
+  9. Navy Trucker Polyester Cap (unisex cap) - a hat/cap, front three-quarter view
+
+SHEET 20 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Navy Floral Cotton Blend T-Shirt (unisex t-shirt)
+  2. Camel Fair Isle Wool Heavy Knit Sweater (men's heavy knit sweater)
+  3. Bottle Green Striped Fleece Sweatshirt (unisex sweatshirt)
+  4. Camel French Terry Sweatshirt (unisex sweatshirt)
+  5. Grey Full Length Cotton Lycra Leggings (women's leggings)
+  6. Silver Wayfarer Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  7. Dark Blue Relaxed Denim Denim Shorts (unisex denim shorts)
+  8. Navy Flip-Flop Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  9. Black Snapback Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+
+SHEET 21 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Dark Blue Regular Denim Denim Jacket (unisex denim jacket)
+  2. Skin 80D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  3. White Regular Linen Blend Linen Trousers (unisex linen trousers)
+  4. Olive Regular Nylon Parka (unisex parka)
+  5. Navy Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  6. Yellow Graphic Cotton Pique Polo Shirt (men's polo shirt) - simple original graphic print, no brand logos
+  7. Olive Regular Cotton Fleece Joggers (unisex joggers)
+  8. Maroon Cable Knit Wool Blend Heavy Knit Sweater (men's heavy knit sweater)
+  9. Navy Abstract Cotton Graphic Tee (unisex graphic tee)
+
+SHEET 22 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. White Trucker Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  2. Navy Heavy Wool Blend Thermal Top (unisex thermal top)
+  3. Green Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  4. Yellow Striped Cotton Crop Top (women's crop top)
+  5. Skin Medium Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  6. Black Heavy Wool Blend Thermal Top (unisex thermal top)
+  7. Black Rayon Maxi Dress (women's maxi dress)
+  8. White Cotton Henley Shirt (men's henley shirt)
+  9. Maroon Straight Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+
+SHEET 23 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Navy Oversized Polyester Parka (unisex parka)
+  2. Grey Relaxed Denim Denim Shorts (unisex denim shorts)
+  3. Mint Green Tie-Dye Georgette Maxi Dress (women's maxi dress)
+  4. Grey Light Thermal Knit Thermal Top (unisex thermal top)
+  5. Maroon Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  6. Light Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  7. Olive Cable Knit Wool Blend Long Cardigan (women's long cardigan)
+  8. Beige Self Design Linen Men Kurta (men's men kurta)
+  9. Grey Melange Fleece Hoodie (unisex hoodie)
+
+SHEET 24 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Mid Blue Skinny Stretch Denim Jeans (unisex jeans)
+  2. Black Slim Stretch Denim Jeans (unisex jeans)
+  3. Coral Abstract Cotton Graphic Tee (unisex graphic tee)
+  4. Turquoise Colour-block Polyester Spandex Rash Guard (unisex rash guard)
+  5. Beige Polka Dot Cotton A-Line Skirt (women's a-line skirt)
+  6. White Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  7. Yellow Cotton Blend T-Shirt (unisex t-shirt)
+  8. Maroon Medium Thermal Knit Thermal Top (unisex thermal top)
+  9. White Colour-block Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+
+SHEET 25 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Light Blue Relaxed Linen Blend Linen Trousers (unisex linen trousers)
+  2. Bottle Green Acrylic Turtleneck (unisex turtleneck)
+  3. Yellow Polka Dot Cotton Romper (women's romper)
+  4. Mid Blue Straight Stretch Denim Jeans (unisex jeans)
+  5. Sky Blue Self Design Cotton Men Kurta (men's men kurta)
+  6. Black Slim Denim Denim Jacket (unisex denim jacket)
+  7. Beige Graphic Cotton Pique Polo Shirt (men's polo shirt) - simple original graphic print, no brand logos
+  8. Camel Rib Knit Knit Dress (women's knit dress)
+  9. Beige Full Length Cotton Lycra Leggings (women's leggings)
+
+SHEET 26 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Black Regular Genuine Leather Leather Jacket (unisex leather jacket)
+  2. White Tropical Polyester Spandex Rash Guard (unisex rash guard)
+  3. Black Polka Dot Rayon Sundress (women's sundress)
+  4. Sky Blue Floral Cotton Sundress (women's sundress)
+  5. Black Bucket Hat Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  6. Beige Checked Denim Mini Skirt (women's mini skirt)
+  7. Navy Striped Georgette Maxi Dress (women's maxi dress)
+  8. Mint Green Tropical Cotton Henley Shirt (men's henley shirt)
+  9. Sky Blue Block Print Linen Men Kurta (men's men kurta)
+
+SHEET 27 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Denim Blue Pleated Denim Mini Skirt (women's mini skirt)
+  2. Yellow Floral Rayon Sundress (women's sundress)
+  3. Tan Flip-Flop Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Yellow Viscose Camisole (women's camisole)
+  5. Black Cable Knit Acrylic Pullover (unisex pullover)
+  6. White Viscose A-Line Skirt (women's a-line skirt)
+  7. Beige Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  8. Transparent Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  9. Black Slim Polyester Quilted Puffer Coat (unisex puffer coat)
+
+SHEET 28 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Grey Heavy Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+  2. Olive Regular Polar Fleece Fleece Jacket (unisex fleece jacket)
+  3. Khaki Slim Linen Linen Trousers (unisex linen trousers)
+  4. Nude 120D Wool Blend Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  5. White Polka Dot Viscose A-Line Skirt (women's a-line skirt)
+  6. White Colour-block Polyester Board Shorts (men's board shorts)
+  7. Olive Regular Linen Blend Linen Trousers (unisex linen trousers)
+  8. Black Regular Nylon Parka (unisex parka)
+  9. Grey Melange Acrylic Turtleneck (unisex turtleneck)
+
+SHEET 29 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Olive Slim Nylon Parka (unisex parka)
+  2. Charcoal Open Knit Acrylic Long Cardigan (women's long cardigan)
+  3. Navy Tropical Rib Knit Crop Top (women's crop top)
+  4. Grey Relaxed French Terry Joggers (unisex joggers)
+  5. Black Cable Knit Wool Blend Pullover (unisex pullover)
+  6. Navy Striped Rib Knit Knit Dress (women's knit dress)
+  7. Khaki Slim Linen Blend Linen Trousers (unisex linen trousers)
+  8. Grey Regular Denim Denim Shorts (unisex denim shorts)
+  9. Grey Medium Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+
+SHEET 30 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Grey Oversized Denim Denim Jacket (unisex denim jacket)
+  2. Coral Floral Waffle Knit Henley Shirt (men's henley shirt)
+  3. Navy Rib Knit Wool Blend Knit Dress (women's knit dress)
+  4. Mid Blue Regular Denim Jeans (unisex jeans)
+  5. Black Regular Polyester Trench Coat (women's trench coat)
+  6. Maroon Cable Knit Wool Blend Pullover (unisex pullover)
+  7. Brown Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  8. Charcoal Acrylic Turtleneck (unisex turtleneck)
+  9. Coral Tie-Dye Cotton Sundress (women's sundress)
+
+SHEET 31 - one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Beige Tie-Dye Cotton Sundress (women's sundress)
+  2. Maroon Full Length Cotton Lycra Leggings (women's leggings)
+  3. Navy Slide Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Black Oversized Denim Denim Jacket (unisex denim jacket)
+  5. Mint Green Typography Cotton Graphic Tee (unisex graphic tee) - print says 'KETRO' in bold letters
+  6. Navy Acrylic Long Cardigan (women's long cardigan)
+  7. Denim Blue Checked Denim Mini Skirt (women's mini skirt)
+  8. Black Tropical Polyester Board Shorts (men's board shorts)
+  9. Brown Slim Faux Leather Leather Jacket (unisex leather jacket)
+
+SHEET 32 - one single square image of this one product:
+  1. Turquoise Striped Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+
+Now generate SHEET 1.
+===== END =====
+
+
+PART 2 - BACKUP PROMPTS (one per sheet, each works on its own in a new chat)
+----------------------------------------------------------------------
+
+--- BACKUP SHEET 1 (save as sheet01.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. White Anime Cotton Graphic Tee (unisex graphic tee) - print is an ORIGINAL cute anime-style face, not any existing character
+  2. Red Striped Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+  3. Grey Medium Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  4. Charcoal Slim Polyester Bomber Jacket (unisex bomber jacket)
+  5. Red Checked Cotton Flannel Flannel Shirt (men's flannel shirt)
+  6. Yellow Cotton Henley Shirt (men's henley shirt)
+  7. Maroon Striped Fleece Hoodie (unisex hoodie)
+  8. Maroon Slim Cotton Fleece Joggers (unisex joggers)
+  9. Black Strappy Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 2 (save as sheet02.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Charcoal Wool Heavy Knit Sweater (men's heavy knit sweater)
+  2. Mid Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  3. Mint Green Floral Rayon Sundress (women's sundress)
+  4. Black Straight Polyester Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  5. Navy Relaxed French Terry Joggers (unisex joggers)
+  6. White Floral Waffle Knit Henley Shirt (men's henley shirt)
+  7. Light Blue Skinny Stretch Denim Jeggings (women's jeggings)
+  8. Khaki Relaxed Cotton Twill Cargo Shorts (men's cargo shorts)
+  9. Beige Polka Dot Georgette Maxi Dress (women's maxi dress)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 3 (save as sheet03.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Black Striped Polyester Spandex Rash Guard (unisex rash guard)
+  2. White Bucket Hat Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  3. Black Slim Polyester Parka (unisex parka)
+  4. Charcoal Regular Nylon Parka (unisex parka)
+  5. Grey High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  6. Black Light Wool Blend Thermal Top (unisex thermal top)
+  7. Olive Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  8. Sky Blue Floral Georgette Maxi Dress (women's maxi dress)
+  9. Khaki Regular Linen Blend Linen Trousers (unisex linen trousers)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 4 (save as sheet04.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Coral Tie-Dye Rayon Sundress (women's sundress)
+  2. Black High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  3. Beige Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  4. White Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  5. White Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  6. White Cotton A-Line Skirt (women's a-line skirt)
+  7. Black Skinny Denim Jeans (unisex jeans)
+  8. Navy Strappy Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  9. Sky Blue Graphic Cotton Graphic Tee (unisex graphic tee) - simple original graphic print, no brand logos
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 5 (save as sheet05.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Sky Blue Striped Cotton T-Shirt (unisex t-shirt)
+  2. Coral Floral Rayon Hawaiian Shirt (men's hawaiian shirt)
+  3. Tan Strappy Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Charcoal Striped Fleece Sweatshirt (unisex sweatshirt)
+  5. White Polka Dot Cotton Romper (women's romper)
+  6. Tan Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  7. Skin 120D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  8. Brown Strappy Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  9. Black Regular Corduroy Corduroy Trousers (men's corduroy trousers)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 6 (save as sheet06.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Beige Regular Nylon Bomber Jacket (unisex bomber jacket)
+  2. Black Striped Rib Knit Knit Dress (women's knit dress)
+  3. White Striped Cotton Pique Polo Shirt (men's polo shirt)
+  4. Grey Heavy Wool Blend Thermal Top (unisex thermal top)
+  5. Navy Regular Linen Blend Linen Trousers (unisex linen trousers)
+  6. Sky Blue Polka Dot Rayon Sundress (women's sundress)
+  7. Yellow Floral Viscose A-Line Skirt (women's a-line skirt)
+  8. Black Tropical Cotton Crop Top (women's crop top)
+  9. Black Floral Linen Blend Romper (women's romper)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 7 (save as sheet07.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Black Typography Fleece Sweatshirt (unisex sweatshirt) - print says 'KETRO' in bold letters
+  2. Yellow Floral Rib Knit Tube Top (women's tube top)
+  3. White Tie-Dye Rayon Sundress (women's sundress)
+  4. Tortoise Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  5. Maroon Wool Blend Long Cardigan (women's long cardigan)
+  6. White Striped Cotton Tank Top (unisex tank top)
+  7. Black Aviator Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  8. Navy 80D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  9. Maroon Regular Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 8 (save as sheet08.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Maroon Wool Blend Heavy Knit Sweater (men's heavy knit sweater)
+  2. Black Floral Cotton Crop Top (women's crop top)
+  3. Beige Tropical Rayon Hawaiian Shirt (men's hawaiian shirt)
+  4. Olive Open Knit Wool Blend Long Cardigan (women's long cardigan)
+  5. Mint Green Cotton Tank Top (unisex tank top)
+  6. Mint Green Viscose Camisole (women's camisole)
+  7. Dark Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  8. Tan Regular Polar Fleece Fleece Jacket (unisex fleece jacket)
+  9. Olive Slim Linen Blend Linen Trousers (unisex linen trousers)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 9 (save as sheet09.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Beige Regular Nylon Parka (unisex parka)
+  2. Navy Bucket Hat Polyester Cap (unisex cap) - a hat/cap, front three-quarter view
+  3. Navy Sports Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Olive Slim Polar Fleece Fleece Jacket (unisex fleece jacket)
+  5. Maroon Straight Cotton Fleece Joggers (unisex joggers)
+  6. Brown Relaxed Polyester Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  7. Beige Graphic Cotton Blend Tube Top (women's tube top) - simple original graphic print, no brand logos
+  8. Coral Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+  9. Grey Slim Stretch Denim Jeans (unisex jeans)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 10 (save as sheet10.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Navy Floral Rayon Maxi Dress (women's maxi dress)
+  2. Black Skinny Stretch Denim Jeggings (women's jeggings)
+  3. White Striped Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  4. Black Wool Blend Turtleneck (unisex turtleneck)
+  5. Olive Regular Cotton Twill Cargo Shorts (men's cargo shorts)
+  6. Navy Tropical Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  7. Black Ankle Length Fleece-lined Leggings (women's leggings)
+  8. Black Cotton Pique Polo Shirt (men's polo shirt)
+  9. Grey Melange Rib Knit Acrylic Turtleneck (unisex turtleneck)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 11 (save as sheet11.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Sky Blue Striped Cotton Romper (women's romper)
+  2. White Floral Cotton A-Line Skirt (women's a-line skirt)
+  3. Brown Regular Genuine Leather Leather Jacket (unisex leather jacket)
+  4. Tan Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  5. Navy Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  6. Coral Tropical Cotton Pique Polo Shirt (men's polo shirt)
+  7. Beige Belted Cotton Gabardine Trench Coat (women's trench coat)
+  8. Yellow Polka Dot Rayon Maxi Dress (women's maxi dress)
+  9. Grey Slim French Terry Joggers (unisex joggers)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 12 (save as sheet12.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Silver Aviator Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  2. Navy Heavy Thermal Knit Thermal Top (unisex thermal top)
+  3. Black Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  4. Bottle Green Cable Knit Wool Blend Long Cardigan (women's long cardigan)
+  5. Navy Striped Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+  6. Maroon Acrylic Pullover (unisex pullover)
+  7. Red Striped Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+  8. Grey Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  9. Black Relaxed Linen Linen Trousers (unisex linen trousers)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 13 (save as sheet13.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Red Polyester Board Shorts (men's board shorts)
+  2. Sky Blue Typography Cotton Graphic Tee (unisex graphic tee) - print says 'KETRO' in bold letters
+  3. Coral Striped Polyester Spandex Rash Guard (unisex rash guard)
+  4. Beige Floral Cotton Sundress (women's sundress)
+  5. Turquoise Striped Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  6. Olive Striped French Terry Sweatshirt (unisex sweatshirt)
+  7. Charcoal Rib Knit Acrylic Turtleneck (unisex turtleneck)
+  8. Yellow Polka Dot Georgette Maxi Dress (women's maxi dress)
+  9. Charcoal Open Knit Wool Blend Long Cardigan (women's long cardigan)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 14 (save as sheet14.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Tan Regular Polyester Bomber Jacket (unisex bomber jacket)
+  2. Grey Melange Wool Blend Long Cardigan (women's long cardigan)
+  3. Maroon Medium Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+  4. Black Tropical Polyester Spandex Rash Guard (unisex rash guard)
+  5. Light Blue Regular Linen Linen Trousers (unisex linen trousers)
+  6. Navy Medium Thermal Knit Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  7. Sky Blue Graphic Rib Knit Crop Top (women's crop top) - simple original graphic print, no brand logos
+  8. Maroon Slim Polyester Bomber Jacket (unisex bomber jacket)
+  9. Brown Straight Polyester Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 15 (save as sheet15.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Charcoal Slim Polar Fleece Fleece Jacket (unisex fleece jacket)
+  2. Olive Typography French Terry Sweatshirt (unisex sweatshirt) - print says 'KETRO' in bold letters
+  3. Black Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  4. Charcoal Rib Knit Wool Blend Knit Dress (women's knit dress)
+  5. Black Graphic Fleece Sweatshirt (unisex sweatshirt) - simple original graphic print, no brand logos
+  6. Light Blue Slim Linen Blend Linen Trousers (unisex linen trousers)
+  7. Olive Fleece Sweatshirt (unisex sweatshirt)
+  8. Mint Green Cotton Romper (women's romper)
+  9. Grey Melange Striped Fleece Sweatshirt (unisex sweatshirt)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 16 (save as sheet16.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Maroon Self Design Linen Men Kurta (men's men kurta)
+  2. White Tropical Cotton Crop Top (women's crop top)
+  3. Beige Graphic Cotton Camisole (women's camisole) - simple original graphic print, no brand logos
+  4. Dark Blue Oversized Denim Denim Jacket (unisex denim jacket)
+  5. Navy Oversized Nylon Bomber Jacket (unisex bomber jacket)
+  6. Black Checked Denim Mini Skirt (women's mini skirt)
+  7. Yellow Rayon Maxi Dress (women's maxi dress)
+  8. Brown Checked Cotton Flannel Flannel Shirt (men's flannel shirt)
+  9. Navy Relaxed Corduroy Corduroy Trousers (men's corduroy trousers)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 17 (save as sheet17.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Coral Graphic Cotton Blend T-Shirt (unisex t-shirt) - simple original graphic print, no brand logos
+  2. Black 120D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  3. Black Graphic Fleece Hoodie (unisex hoodie) - simple original graphic print, no brand logos
+  4. Brown Flip-Flop Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  5. Coral Striped Cotton Tank Top (unisex tank top)
+  6. Charcoal Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  7. Tan Strappy Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  8. Navy Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  9. White Striped Cotton Blend T-Shirt (unisex t-shirt)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 18 (save as sheet18.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Skin 80D Wool Blend Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  2. Red Tropical Nylon Spandex Bikini (women's bikini) - two-piece bikini, top above bottom
+  3. Brown Regular Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  4. Beige Ankle Length Cotton Lycra Leggings (women's leggings)
+  5. Black Floral Rayon Sundress (women's sundress)
+  6. Beige Rib Knit Tube Top (women's tube top)
+  7. Mint Green Pleated Viscose A-Line Skirt (women's a-line skirt)
+  8. Bottle Green Striped Acrylic Pullover (unisex pullover)
+  9. Maroon Full Length Fleece-lined Leggings (women's leggings)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 19 (save as sheet19.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Maroon Straight French Terry Joggers (unisex joggers)
+  2. Navy Slim Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+  3. Yellow Tropical Rayon Hawaiian Shirt (men's hawaiian shirt)
+  4. Camel Regular Polyester Trench Coat (women's trench coat)
+  5. Maroon Heavy Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  6. Beige Floral Cotton Blend Tube Top (women's tube top)
+  7. Light Blue Regular Denim Denim Jacket (unisex denim jacket)
+  8. Mint Green Floral Cotton Blend Tank Top (unisex tank top)
+  9. Navy Trucker Polyester Cap (unisex cap) - a hat/cap, front three-quarter view
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 20 (save as sheet20.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Navy Floral Cotton Blend T-Shirt (unisex t-shirt)
+  2. Camel Fair Isle Wool Heavy Knit Sweater (men's heavy knit sweater)
+  3. Bottle Green Striped Fleece Sweatshirt (unisex sweatshirt)
+  4. Camel French Terry Sweatshirt (unisex sweatshirt)
+  5. Grey Full Length Cotton Lycra Leggings (women's leggings)
+  6. Silver Wayfarer Polycarbonate Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  7. Dark Blue Relaxed Denim Denim Shorts (unisex denim shorts)
+  8. Navy Flip-Flop Leather Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  9. Black Snapback Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 21 (save as sheet21.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Dark Blue Regular Denim Denim Jacket (unisex denim jacket)
+  2. Skin 80D Nylon Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  3. White Regular Linen Blend Linen Trousers (unisex linen trousers)
+  4. Olive Regular Nylon Parka (unisex parka)
+  5. Navy Slim Cotton Twill Cargo Shorts (men's cargo shorts)
+  6. Yellow Graphic Cotton Pique Polo Shirt (men's polo shirt) - simple original graphic print, no brand logos
+  7. Olive Regular Cotton Fleece Joggers (unisex joggers)
+  8. Maroon Cable Knit Wool Blend Heavy Knit Sweater (men's heavy knit sweater)
+  9. Navy Abstract Cotton Graphic Tee (unisex graphic tee)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 22 (save as sheet22.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. White Trucker Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  2. Navy Heavy Wool Blend Thermal Top (unisex thermal top)
+  3. Green Buffalo Check Cotton Flannel Flannel Shirt (men's flannel shirt)
+  4. Yellow Striped Cotton Crop Top (women's crop top)
+  5. Skin Medium Wool Blend Thermal Set (unisex thermal set) - matching thermal top and bottom shown together
+  6. Black Heavy Wool Blend Thermal Top (unisex thermal top)
+  7. Black Rayon Maxi Dress (women's maxi dress)
+  8. White Cotton Henley Shirt (men's henley shirt)
+  9. Maroon Straight Cotton Fleece Tracksuit (unisex tracksuit) - matching track jacket and track pants shown together
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 23 (save as sheet23.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Navy Oversized Polyester Parka (unisex parka)
+  2. Grey Relaxed Denim Denim Shorts (unisex denim shorts)
+  3. Mint Green Tie-Dye Georgette Maxi Dress (women's maxi dress)
+  4. Grey Light Thermal Knit Thermal Top (unisex thermal top)
+  5. Maroon Regular Polyester Quilted Puffer Coat (unisex puffer coat)
+  6. Light Blue High-Rise Skinny Stretch Denim Jeggings (women's jeggings)
+  7. Olive Cable Knit Wool Blend Long Cardigan (women's long cardigan)
+  8. Beige Self Design Linen Men Kurta (men's men kurta)
+  9. Grey Melange Fleece Hoodie (unisex hoodie)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 24 (save as sheet24.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Mid Blue Skinny Stretch Denim Jeans (unisex jeans)
+  2. Black Slim Stretch Denim Jeans (unisex jeans)
+  3. Coral Abstract Cotton Graphic Tee (unisex graphic tee)
+  4. Turquoise Colour-block Polyester Spandex Rash Guard (unisex rash guard)
+  5. Beige Polka Dot Cotton A-Line Skirt (women's a-line skirt)
+  6. White Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  7. Yellow Cotton Blend T-Shirt (unisex t-shirt)
+  8. Maroon Medium Thermal Knit Thermal Top (unisex thermal top)
+  9. White Colour-block Nylon Spandex Swimsuit (women's swimsuit) - one-piece swimsuit
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 25 (save as sheet25.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Light Blue Relaxed Linen Blend Linen Trousers (unisex linen trousers)
+  2. Bottle Green Acrylic Turtleneck (unisex turtleneck)
+  3. Yellow Polka Dot Cotton Romper (women's romper)
+  4. Mid Blue Straight Stretch Denim Jeans (unisex jeans)
+  5. Sky Blue Self Design Cotton Men Kurta (men's men kurta)
+  6. Black Slim Denim Denim Jacket (unisex denim jacket)
+  7. Beige Graphic Cotton Pique Polo Shirt (men's polo shirt) - simple original graphic print, no brand logos
+  8. Camel Rib Knit Knit Dress (women's knit dress)
+  9. Beige Full Length Cotton Lycra Leggings (women's leggings)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 26 (save as sheet26.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Black Regular Genuine Leather Leather Jacket (unisex leather jacket)
+  2. White Tropical Polyester Spandex Rash Guard (unisex rash guard)
+  3. Black Polka Dot Rayon Sundress (women's sundress)
+  4. Sky Blue Floral Cotton Sundress (women's sundress)
+  5. Black Bucket Hat Cotton Cap (unisex cap) - a hat/cap, front three-quarter view
+  6. Beige Checked Denim Mini Skirt (women's mini skirt)
+  7. Navy Striped Georgette Maxi Dress (women's maxi dress)
+  8. Mint Green Tropical Cotton Henley Shirt (men's henley shirt)
+  9. Sky Blue Block Print Linen Men Kurta (men's men kurta)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 27 (save as sheet27.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Denim Blue Pleated Denim Mini Skirt (women's mini skirt)
+  2. Yellow Floral Rayon Sundress (women's sundress)
+  3. Tan Flip-Flop Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Yellow Viscose Camisole (women's camisole)
+  5. Black Cable Knit Acrylic Pullover (unisex pullover)
+  6. White Viscose A-Line Skirt (women's a-line skirt)
+  7. Beige Oversized Polyester Quilted Puffer Coat (unisex puffer coat)
+  8. Transparent Wayfarer Metal Sunglasses (unisex sunglasses) - a pair of sunglasses, front view, folded arms open
+  9. Black Slim Polyester Quilted Puffer Coat (unisex puffer coat)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 28 (save as sheet28.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Grey Heavy Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+  2. Olive Regular Polar Fleece Fleece Jacket (unisex fleece jacket)
+  3. Khaki Slim Linen Linen Trousers (unisex linen trousers)
+  4. Nude 120D Wool Blend Stockings (women's stockings) - a pair of sheer tights laid flat (denier = how sheer)
+  5. White Polka Dot Viscose A-Line Skirt (women's a-line skirt)
+  6. White Colour-block Polyester Board Shorts (men's board shorts)
+  7. Olive Regular Linen Blend Linen Trousers (unisex linen trousers)
+  8. Black Regular Nylon Parka (unisex parka)
+  9. Grey Melange Acrylic Turtleneck (unisex turtleneck)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 29 (save as sheet29.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Olive Slim Nylon Parka (unisex parka)
+  2. Charcoal Open Knit Acrylic Long Cardigan (women's long cardigan)
+  3. Navy Tropical Rib Knit Crop Top (women's crop top)
+  4. Grey Relaxed French Terry Joggers (unisex joggers)
+  5. Black Cable Knit Wool Blend Pullover (unisex pullover)
+  6. Navy Striped Rib Knit Knit Dress (women's knit dress)
+  7. Khaki Slim Linen Blend Linen Trousers (unisex linen trousers)
+  8. Grey Regular Denim Denim Shorts (unisex denim shorts)
+  9. Grey Medium Thermal Knit Thermal Bottom (unisex thermal bottom) - thermal long-john bottoms
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 30 (save as sheet30.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Grey Oversized Denim Denim Jacket (unisex denim jacket)
+  2. Coral Floral Waffle Knit Henley Shirt (men's henley shirt)
+  3. Navy Rib Knit Wool Blend Knit Dress (women's knit dress)
+  4. Mid Blue Regular Denim Jeans (unisex jeans)
+  5. Black Regular Polyester Trench Coat (women's trench coat)
+  6. Maroon Cable Knit Wool Blend Pullover (unisex pullover)
+  7. Brown Sports Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  8. Charcoal Acrylic Turtleneck (unisex turtleneck)
+  9. Coral Tie-Dye Cotton Sundress (women's sundress)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 31 (save as sheet31.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one square image containing a 3 x 3 grid of 9 EQUAL square cells, separated by thin white gaps, one product per cell, filled left-to-right, top-to-bottom in exactly this order:
+  1. Beige Tie-Dye Cotton Sundress (women's sundress)
+  2. Maroon Full Length Cotton Lycra Leggings (women's leggings)
+  3. Navy Slide Synthetic Sandals (unisex sandals) - a pair of sandals, seen from above at a slight angle
+  4. Black Oversized Denim Denim Jacket (unisex denim jacket)
+  5. Mint Green Typography Cotton Graphic Tee (unisex graphic tee) - print says 'KETRO' in bold letters
+  6. Navy Acrylic Long Cardigan (women's long cardigan)
+  7. Denim Blue Checked Denim Mini Skirt (women's mini skirt)
+  8. Black Tropical Polyester Board Shorts (men's board shorts)
+  9. Brown Slim Faux Leather Leather Jacket (unisex leather jacket)
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+--- BACKUP SHEET 32 (save as sheet32.png) ---
+Generate a product photo sheet for KETRO, an Indian online clothing store: one single square image of this one product:
+  1. Turquoise Striped Polyester Swimsuit (women's swimsuit) - one-piece swimsuit
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.
+
+
+PART 3 - ONE PRODUCT (to fix a single wrong photo)
+----------------------------------------------------------------------
+Generate one square product photo for KETRO, an Indian online clothing store: <paste the product line here>
+
+STYLE RULES (apply to every image):
+- Professional e-commerce catalogue photo, like a premium Indian online clothing store.
+- Each product shown ALONE, front view, centred, on a plain pure-white background with a soft shadow.
+- Clothes as an invisible/ghost mannequin shot (no person, no face, no hands, no hanger).
+- Exact colour, pattern and fabric as written. Realistic fabric texture, soft studio lighting.
+- NO text, labels, numbers, logos, watermarks or borders anywhere (except a print that is part of the garment when the description asks for it).
+- Same camera distance and lighting in every cell so the products look like one catalogue.

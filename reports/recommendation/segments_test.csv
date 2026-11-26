@@ -1,0 +1,5 @@
+segment,customers,hit_hybrid,hit_popular,ndcg_hybrid,ndcg_popular
+new (no history),354,0.2571,0.2571,0.0772,0.0772
+1-5 interactions,413,0.2228,0.1719,0.0826,0.0646
+6-20 interactions,1473,0.2186,0.1935,0.0812,0.0690
+21+ interactions,12428,0.2841,0.2232,0.1013,0.0746
